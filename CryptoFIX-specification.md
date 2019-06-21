@@ -427,9 +427,9 @@ from the counterparty that match criteria provided on the request
 </thead>
 <tbody>
 <tr class="odd">
-<td><blockquote>
+<td>
 <p>Tag</p>
-</blockquote></td>
+</td>
 <td><blockquote>
 <p>Name</p>
 </blockquote></td>
