@@ -22,11 +22,7 @@ Author: Franck MIKULECZ + Zsolt VASMATICS
 
 #### Contents
 
-[Document Revision: 2](#_Toc310938613)
-
-[Document reviewers: 2](#_Toc310938614)
-
-[Introduction 4](#_Toc310938615)
+[Intro](#_Toc310938615)
 
 [Support and technical help: 4](#_Toc310938616)
 
