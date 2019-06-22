@@ -1,10 +1,8 @@
 **Liquidity Provider Integration**
 
 Version: 1.0 DRAFT  
-  
-**Author:  
-**Franck MIKULECZ and  
-Zsolt VASMATICS
+
+Author: Franck MIKULECZ + Zsolt VASMATICS
 
 <span id="_Toc310938613" class="anchor"></span>Document Revision:
 
