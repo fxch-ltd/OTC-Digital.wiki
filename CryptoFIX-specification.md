@@ -20,28 +20,10 @@ Author: Franck MIKULECZ + Zsolt VASMATICS
 | Zsolt Vasmatics (DevOps) | ../06/2019      |           |
 |                          |                 |           |
 
-#### Contents
-
-[Intro](#_Toc310938615)
-[2 System Description 5](#system-description)
-[2.2 System capabilities & practical usage
-6](#system-capabilities-practical-usage)
-[2.3 Network connectivity to EMM and general session handling
-7](#network-connectivity-to-crypto-rfq-and-general-session-handling)
-[3 Session Protocol – Fixt1.1 9](#session-protocol-fixt1.1)
-[4 Messages common to both Gateways
-10](#messages-common-to-both-gateways)
-[5 MarketView Gateway 14](#_Toc310938638)
-[6 Orders and Quotes Handler Gateway (OQH) 17](#section)
-[6.3 Requesting QUOTES 21](#_Toc310938665)
-[6.4 Single QUOTES Handling 22](#single-quotes-handling)
-[6.5 Mass QUOTE Handling 28](#mass-quote-handling)
 
 <span id="_Toc310938615" class="anchor"></span>Introduction
 
-**This document is a general implementation guide for Crypto OTC
-Liquidity Providers wishing to integrate to BAXTER’s “Crypto-RFQ” system
-via its standard FIX Gateway.**
+**This document is a general implementation guide for Crypto OTC Liquidity Providers wishing to integrate to BAXTER’s “Crypto-RFQ” system via its standard FIX Gateway.**
 
 We have thrived to fully adhere and comply with the FIX Protocol
 specification. You can always refer to the original FIX Protocol
