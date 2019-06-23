@@ -10,7 +10,7 @@ Revision:
 | --- | --- | --- |
 | 0.8 | 12/06/2019 | Inital version |
 
-<span id="_Toc310938614" class="anchor"></span>Document reviewers:
+reviewers:
 
 | Reviewer:                | Date of Review: | Approved: |
 | ------------------------ | --------------- | --------- |
