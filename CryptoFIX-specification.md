@@ -38,22 +38,16 @@ For support issues and questions, please contact us on: +44 24/7 722 06 02. You 
 
 This section gives a general business description of what Crypto-RFQ is, how it works and proposes several examples of how to encode correct messages to operate with it.
 
-### Business Concept: Crypto-RFQ
+#### Business Concept: Crypto-RFQ
 
-Crypto-RFQ is a trading system that consists of a high performance Electronic Trading host based on the BAXTER Technologies Ltd.
-battle-tested Foreign Exchange PriceEngine core technology. The first version of this system was commissioned in 2000 to power an FX Derivatives quoting system. Many versions upgrades of this initial infrastructure have been in operation uninterrupted with Tier1 and Tier2 Banks around the world.
+Crypto-RFQ is a trading system that consists of a high performance Electronic Trading host based on the BAXTER Technologies Ltd. battle-tested Foreign Exchange PriceEngine core technology. The first version of this system was commissioned in 2000 to power an FX Derivatives quoting system. Many versions upgrades of this initial infrastructure have been in operation uninterrupted with Tier1 and Tier2 Banks around the world.
 
-The Crypto-RFQ implementation extends the core functions - initially
-designed for Foreign Exchange – to Crypto Currencies. It allows
-Liquidity Providers (LP’s) to participate in a Streaming Quote (a.k.a.
-RFS) model to serve Institutional market participants.  
-Conscious of the same risks and difficulties of providing liquidity in
-Crypto as in Foreign Exchange, we have enabled both unconditionally
-tradeable Quoting (for smaller sizes e.g. Retail Broker flow) as well as
+The Crypto-RFQ implementation extends the core functions - initially designed for Foreign Exchange – to Crypto Currencies. It allows Liquidity Providers (LP’s) to participate in a Streaming Quote (a.k.a. RFS) model to serve Institutional market participants.
+Conscious of the same risks and difficulties of providing liquidity in Crypto as in Foreign Exchange, we have enabled both unconditionally tradeable Quoting (for smaller sizes e.g. Retail Broker flow) as well as
 “last-look” (for larger sizes e.g. OTC bloc trades).
 
-<span id="_Toc310938619" class="anchor"></span>Offering liquidity:
-Quotes and Mass Quotes
+
+####Quotes and Mass Quotes
 
 Whether on a continuous basis, single-sided or two-sided, LPs can offer
 liquidity into Crypto-RFQ via sending “Quotes” or “Mass Quotes” (layered
@@ -70,7 +64,8 @@ the LP who provided the Quote, expecting an ExecutionReport with
 Partial-Fill, Fill or Reject status in return. Orders can be restricted
 for minimum tradeable size.
 
-##### System capabilities & practical usage
+
+## System capabilities & practical usage
 
 The FIX Gateway implementation of Crypto-RFQ is configured to use two
 different FIX sessions (installed on different ports):
