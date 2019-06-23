@@ -9,9 +9,6 @@ Author: Franck MIKULECZ + Zsolt VASMATICS
 | Revision Number: | Date:      | Changes:       |
 | ---------------- | ---------- | -------------- |
 | 1.0              | 12/06/2019 | Inital version |
-|                  |            |                |
-|                  |            |                |
-|                  |            |                |
 
 <span id="_Toc310938614" class="anchor"></span>Document reviewers:
 
