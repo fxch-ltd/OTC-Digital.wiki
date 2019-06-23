@@ -8,14 +8,13 @@ Author: Franck MIKULECZ + Zsolt VASMATICS
 
 | Revision Number: | Date:      | Changes:       |
 | ---------------- | ---------- | -------------- |
-| 1.0              | 12/06/2019 | Inital version |
+| 0.8              | 12/06/2019 | Inital version |
 
 <span id="_Toc310938614" class="anchor"></span>Document reviewers:
 
 | Reviewer:                | Date of Review: | Approved: |
 | ------------------------ | --------------- | --------- |
 | Zsolt Vasmatics (DevOps) | ../06/2019      |           |
-|                          |                 |           |
 
 
 <span id="_Toc310938615" class="anchor"></span>Introduction
