@@ -4,8 +4,7 @@ Version: 1.0 DRAFT
 
 Author: Franck MIKULECZ + Zsolt VASMATICS
 
-<span id="_Toc310938613" class="anchor"></span>Document Revision:
-
+Revision:
 | Revision Number: | Date:      | Changes:       |
 | ---------------- | ---------- | -------------- |
 | 0.8              | 12/06/2019 | Inital version |
