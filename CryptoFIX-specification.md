@@ -21,21 +21,15 @@ Reviewers:
 
 **This document is a general implementation guide for Crypto OTC Liquidity Providers wishing to integrate to BAXTER’s “Crypto-RFQ” system via its standard FIX Gateway.**
 
-We have thrived to fully adhere and comply with the latest FIX Protocol 5.0_SP2 specification. You can always refer to the original FIX specifications [here](https://www.fixtrading.org/standards/) where general
-FIX documentation can be downloaded. A subset of the FIX specification
-version 5.0\_SP2 and the FIXT 1.1 has been implemented to grant you
-electronic access to Crypto-RFQ.
+We have thrived to fully adhere and comply with the latest FIX Protocol 5.0_SP2 specification. You can always refer to the original FIX specifications [here](https://www.fixtrading.org/standards/), where general
+FIX documentation can be downloaded. A subset of the FIX specification version 5.0\_SP2 and the FIXT 1.1 has been implemented to grant you electronic access to Crypto-RFQ.
 
-To outline essential business element of this implementation, we have
-highlighted in color particular paragraphs. We recommend that you pay
-special attention to these elements and discuss them with us if you wish
+To outline essential business element of this implementation, we have highlighted in color particular paragraphs. We recommend that you pay special attention to these elements and discuss them with us if you wish
 to obtain further clarifications.
 
-<span id="_Toc310938616" class="anchor"></span>Support and technical
-help:
+### Support and technical help:
 
-For support issues and questions, please contact us on: +44 24/7 722 06
-02. You can e-Mail non urgent requests to <support@baxter-it.com>
+For support issues and questions, please contact us on: +44 24/7 722 06 02. You can e-Mail non urgent requests to support@baxter-it.com
 
 ####   
 System Description
