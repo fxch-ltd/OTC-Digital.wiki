@@ -27,9 +27,12 @@ FIX documentation can be downloaded. A subset of the FIX specification version 5
 To outline essential business element of this implementation, we have highlighted in color particular paragraphs. We recommend that you pay special attention to these elements and discuss them with us if you wish
 to obtain further clarifications.
 
-### Support and technical help:
+#### Support and technical help:
 
 For support issues and questions, please contact us on: +44 24/7 722 06 02. You can e-Mail non urgent requests to support@baxter-it.com
+
+
+
 
 ## System Description
 
