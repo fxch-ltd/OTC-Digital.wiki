@@ -6,7 +6,7 @@
 
 Trading strategies, code quality and infrastructure management are topics of intense competition and differentiation between trading firms. We believe that good FIX syntax and clarity in electronic trading dialogue should be shared to improve the industry efficiency as a whole.
 
-The team at FXCH Ltd. has developed dedicated time and resources for these specifications. We would be grateful to receive your comments + suggestions for changes and improvements.
+The team at FXCH Ltd. has dedicated time and resources for these specifications. We would be grateful to receive your comments + suggestions for changes, improvements or just a thumbs up  :+1:   :clap:   :blush:
 
 
 Liquidity Providers wishing to integrate to BAXTER’s “Crypto-RFQ” system via its standard FIX Gateway.**
@@ -21,14 +21,3 @@ to obtain further clarifications.
 
 For support issues and questions, please contact us on: +44 24/7 722 06 02. You can e-Mail non urgent requests to support@baxter-it.com
 
-
-
-Copyright 2019 BAXTER Technologies Ltd.
-
-###### Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License.
-###### You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-###### Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and limitations under the License.]
