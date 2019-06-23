@@ -2,22 +2,17 @@
 
 ## Introduction
 
-** This document is an Open Source FIX implementation guide for integrating with a Crypto-OTC System or ECN. It can save Market Participants considerable time if used as a standard to implement "AS IS" or be forked with the variations that may suit your own circumstances.
+**This document is an Open Source FIX implementation guide** for integrating with a Crypto-OTC System or ECN. It can save Market Participants considerable time if used as a standard to implement "AS IS" or be forked with the variations that may suit your own circumstances.
 
 Trading strategies, code quality and infrastructure management are topics of intense competition and differentiation between trading firms. We believe that good FIX syntax and clarity in electronic trading dialogue should be shared to improve the industry efficiency as a whole.
 
 The team at FXCH Ltd. has dedicated time and resources for these specifications. We would be grateful to receive your comments + suggestions for changes, improvements or just a thumbs up  :+1:   :clap:   :blush:
 
 
-Liquidity Providers wishing to integrate to BAXTER’s “Crypto-RFQ” system via its standard FIX Gateway.**
+We have thrived to fully adhere and comply with the latest FIX Protocol 5.0_SP2 specification. You can always refer to the [original FIX specifications here](https://www.fixtrading.org/standards/), where general
+documentation can be downloaded.
+A subset of the FIX version 5.0_SP2 and the FIXT 1.1 messages have been selected to represent a set of features necessary to deal in a Quote-driven context for Crypto-RFQ.
 
-We have thrived to fully adhere and comply with the latest FIX Protocol 5.0_SP2 specification. You can always refer to the original FIX specifications [here](https://www.fixtrading.org/standards/), where general
-FIX documentation can be downloaded. A subset of the FIX specification version 5.0\_SP2 and the FIXT 1.1 has been implemented to grant you electronic access to Crypto-RFQ.
-
-To outline essential business element of this implementation, we have highlighted in color particular paragraphs. We recommend that you pay special attention to these elements and discuss them with us if you wish
-to obtain further clarifications.
-
-#### Support and technical help:
-
-For support issues and questions, please contact us on: +44 24/7 722 06 02. You can e-Mail non urgent requests to support@baxter-it.com
+To outline essential business elements of this implementation,
+> we have highlighted particular paragraphs. We recommend that you pay special attention to these elements and discuss them with the us or the FIX community if you wish to obtain further clarifications.
 
