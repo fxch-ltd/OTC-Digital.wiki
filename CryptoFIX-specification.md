@@ -17,7 +17,7 @@ Reviewers:
 | Zsolt Vasmatics (DevOps) | ../06/2019 | |
 
 
-<span id="_Toc310938615" class="anchor"></span>Introduction
+###Introduction
 
 **This document is a general implementation guide for Crypto OTC Liquidity Providers wishing to integrate to BAXTER’s “Crypto-RFQ” system via its standard FIX Gateway.**
 
