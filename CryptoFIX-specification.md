@@ -47,7 +47,7 @@ Conscious of the same risks and difficulties of providing liquidity in Crypto as
 “last-look” (for larger sizes e.g. OTC bloc trades).
 
 
-####Quotes and Mass Quotes
+#### Quotes and Mass Quotes
 
 Whether on a continuous basis, single-sided or two-sided, LPs can offer
 liquidity into Crypto-RFQ via sending “Quotes” or “Mass Quotes” (layered
