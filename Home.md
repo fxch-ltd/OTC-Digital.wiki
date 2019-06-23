@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**This document is an Open Source FIX implementation guide for integrating with a Crypto-OTC System or ECN. It can save Market Participants considerable time if used as a standard to implement "AS IS" or be forked with the variations that may suit your own circumstances.
+** This document is an Open Source FIX implementation guide for integrating with a Crypto-OTC System or ECN. It can save Market Participants considerable time if used as a standard to implement "AS IS" or be forked with the variations that may suit your own circumstances.
 
 Trading strategies, code quality and infrastructure management are topics of intense competition and differentiation between trading firms. We believe that good FIX syntax and clarity in electronic trading dialogue should be shared to improve the industry efficiency as a whole.
 
