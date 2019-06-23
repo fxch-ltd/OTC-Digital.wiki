@@ -10,11 +10,11 @@ Revision:
 | --- | --- | --- |
 | 0.8 | 12/06/2019 | Inital version |
 
-reviewers:
+Reviewers:
 
-| Reviewer:                | Date of Review: | Approved: |
-| ------------------------ | --------------- | --------- |
-| Zsolt Vasmatics (DevOps) | ../06/2019      |           |
+| Reviewer: | Date of Review: | Approved: |
+| --- | --- | --- |
+| Zsolt Vasmatics (DevOps) | ../06/2019 | |
 
 
 <span id="_Toc310938615" class="anchor"></span>Introduction
