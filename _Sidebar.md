@@ -1,3 +1,3 @@
 #### [Introduction](https://github.com/fxch-ltd/OTC-Digital/wiki)
 #### [General System Description](https://github.com/fxch-ltd/OTC-Digital/wiki/General-System-Description)
-#### [FIX Sessions handling](https://github.com/fxch-ltd/OTC-Digital/wiki)
+#### [FIX Sessions handling](https://github.com/fxch-ltd/OTC-Digital/wiki/FIX-Sessions-handling)
