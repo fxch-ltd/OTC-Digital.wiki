@@ -1,9 +1,9 @@
 
-###### This section gives a general business description of what Crypto-RFQ is, how it works and proposes several examples of how to encode correct messages to operate with it.
+###### This section gives a general business description of what Crypto-RFQ is, how it works and how to encode messages to operate with it.
 
 #### Business Concept: Crypto-RFQ
 
-Crypto-RFQ is a reference trading system that consists of a high performance Electronic Trading host similar to those used in Foreign Exchange for many years. It allows to connect Users and Intermediaries wishing to trade or distribute access to trading on one side, and Liquidity Providers wishing to Quote these markets.
+Crypto-RFQ is a reference trading system that consists of a high performance Electronic Trading host similar to those used in Foreign Exchange for many years. It allows to connect Users and Intermediaries wishing to trade or distribute access to trading on one side, and Liquidity Providers wishing to Quote these markets on the other.
 
 Crypto-RFQ extends the core functions battle-tested in Foreign Exchange to Crypto Currencies. It allows Liquidity Providers (LP’s) to participate in a Streaming Quote (a.k.a. RFS) model to serve Institutional market participants.  
 >Conscious of the same risks and difficulties of providing liquidity in Crypto as in Foreign Exchange, we have enabled both **unconditionally tradeable** Quoting (for smaller sizes e.g. Retail Broker flow) as well as
@@ -12,18 +12,9 @@ Crypto-RFQ extends the core functions battle-tested in Foreign Exchange to Crypt
 
 #### Quotes and Mass Quotes
 
-Whether on a continuous basis, single-sided or two-sided, LPs can offer
-liquidity into Crypto-RFQ via sending “Quotes” or “Mass Quotes” (layered
-Quotes) via FIX into the Trading System.  
-“Public” Quotes will appear in the market data feed disseminated to all
-Users. Private Quotes will be seen only by the User who requested
-them.  
-Tradeable Quotes are matched with User Orders by the Trading System. An
-ExecutionReport is sent to the LP who provided the Quote.
+Whether on a continuous basis, single-sided or two-sided, LPs can offer liquidity into Crypto-RFQ via sending “Quotes” or “Mass Quotes” (layered Quotes) via FIX into the Trading System.  
+“Public” Quotes appear in the market data feed disseminated to all Users. Private Quotes are seen only by the User who requested them.  
+"Tradeable" Quotes are matched with User Orders by the Trading System. An ExecutionReport is sent to the LP who provided that Quote without last-look.
 
-“Indicative” Quotes allow liquidity provision in large sizes on a “last
-look” basis. An IoC (Immediate-or-Cancel) NewOrderSingle with is sent to
-the LP who provided the Quote, expecting an ExecutionReport with
-Partial-Fill, Fill or Reject status in return. Orders can be restricted
-for minimum tradeable size.
+“Indicative” Quotes allow liquidity provision in large sizes on a “last look” basis. An IoC (Immediate-or-Cancel) NewOrderSingle is sent to the LP who provided the Quote, expecting an ExecutionReport with Partial-Fill, Fill or Reject status in return. Orders can be restricted for minimum tradeable size and other parameters.
 
