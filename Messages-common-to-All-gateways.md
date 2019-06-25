@@ -13,4 +13,20 @@ The Currency(15) field can be used to request a list of all Securities including
 
 The SecurityListRequest message is used to return a list of securities that match criteria provided on the request
 
+TABLE INSERT HERE
+
+* Providing a list of securities
+
+The Security List message is used by the LP or by the System to return a list of securities that matches the criteria specified in the Security List Request. The intent is to inform the other party of the Instruments that will be supported for trading.
+
+TABLE INSERT HERE
+
+* Business Message Reject
+
+The BusinessMessageReject message can reject an application-level message which fulfills session-level rules and cannot be rejected via any other means. If the message fails a session-level rule (e.g. body length is incorrect), a session-level Reject message will be issued by Crypto-RFQ.
+
+
+Whenever possible, The System will describe the cause of the failure in the Text field (e.g. “Unknown Symbol: XYZ”).
+
+INSERT TABLE HERE
 
