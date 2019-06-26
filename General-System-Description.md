@@ -7,7 +7,7 @@ Crypto-RFQ is a reference trading system that consists of a high performance Ele
 
 Crypto-RFQ extends the core functions battle-tested in Foreign Exchange to Crypto Currencies. It allows Liquidity Providers (LP’s) to participate in a Streaming Quote (a.k.a. RFS) model to serve Institutional market participants.  
 >Conscious of the same risks and difficulties of providing liquidity in Crypto as in Foreign Exchange, we have enabled both **unconditionally tradeable** Quoting (for smaller sizes e.g. Retail Broker flow) as well as
-***Last-Look*** (for larger sizes e.g. OTC bloc trades).
+***last-Look*** (for larger sizes e.g. OTC bloc trades).
 
 
 #### Quotes and Mass Quotes
