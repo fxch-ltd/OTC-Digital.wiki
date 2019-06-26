@@ -14,7 +14,7 @@ Crypto-RFQ extends the core functions battle-tested in Foreign Exchange to Crypt
 
 Whether on a continuous basis, single-sided or two-sided, LPs can offer liquidity into Crypto-RFQ via sending “Quotes” or “Mass Quotes” (layered Quotes) via FIX into the Trading System.  
 “Public” Quotes appear in the market data feed disseminated to all Users. Private Quotes are seen only by the User who requested them.  
-"Tradeable" Quotes are matched with User Orders by the Trading System. An ExecutionReport is sent to the LP who provided that Quote without last-look.
+"Tradeable" Quotes are matched with User Orders by the Trading System. An ExecutionReport is sent directly to both the LP who provided that Quote and to the User without ***last-look***.
 
-“Indicative” Quotes allow liquidity provision in large sizes on a “last look” basis. An IoC (Immediate-or-Cancel) NewOrderSingle is sent to the LP who provided the Quote, expecting an ExecutionReport with Partial-Fill, Fill or Reject status in return. Orders can be restricted for minimum tradeable size and other parameters.
+“Indicative” Quotes allow liquidity provision in larger sizes on a ***last look*** basis. The System will forward a User's IoC (Immediate-or-Cancel) NewOrderSingle to the LP who provided the Quote, expecting an ExecutionReport with Partial-Fill, Fill or Reject status in return. User Orders can be restricted for minimum tradeable size and other parameters.
 
