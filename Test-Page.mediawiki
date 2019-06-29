@@ -12,3 +12,79 @@
 |Butter
 |Yogurt
 |}
+-----------------------------------
+
+
+
+
+{| align="center" style="border-spacing:0;width:17.069cm;"
+|- style="background-color:#668096;border-top:1.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:1.5pt solid #668096;border-right:1.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;"
+!colspan="6" | | <span style="color:#ffffff;">Security​List​Request</span>
+|-
+!colspan="3" |  align=center style="background-color:#002b50;border-top:0.5pt solid #668096;border-bottom:3pt solid #ffa600;border-left:1.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#ffffff;">Tag</span>
+! align=center style="background-color:#002b50;border-top:0.5pt solid #668096;border-bottom:3pt solid #ffa600;border-left:0.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#ffffff;">Name</span>
+! align=center style="background-color:#002b50;border-top:0.5pt solid #668096;border-bottom:3pt solid #ffa600;border-left:0.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#ffffff;">Req FIX</span>
+! align=center style="background-color:#002b50;border-top:0.5pt solid #668096;border-bottom:3pt solid #ffa600;border-left:0.5pt solid #668096;border-right:1.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#ffffff;">Description</span>
+|-
+| colspan="4"  style="background-color:#ffffff;border-top:3pt solid #ffa600;border-bottom:0.5pt solid #668096;border-left:1.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">''Standard​Header''</span>
+| style="background-color:#ffffff;border-top:3pt solid #ffa600;border-bottom:0.5pt solid #668096;border-left:0.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Y</span>
+| style="background-color:#ffffff;border-top:3pt solid #ffa600;border-bottom:0.5pt solid #668096;border-left:0.5pt solid #668096;border-right:1.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;color:#002b50;" | 
+|-
+| colspan="3"  style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:1.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">320</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Security​Req​ID</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Y</span>
+| style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:0.5pt solid #668096;border-right:1.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Unique ID of a Security Definition Request.</span>
+|-
+| colspan="3"  style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:1.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">559</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Security​List​Request​Type</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Y</span>
+| style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:0.5pt solid #668096;border-right:1.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Type of Security List Request being made</span>
+
+<span style="color:#002b50;">1 = SecurityType and/or CFICode</span>
+
+<span style="color:#002b50;">4 = All Securities</span>
+|-
+| colspan="3"  style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:1.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">1470</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Security​List​Type</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;color:#002b50;" | 
+| style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:0.5pt solid #668096;border-right:1.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Indentifies a list type</span>
+
+<span style="color:#002b50;">2 = Trading List</span>
+|-
+| colspan="3"  style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:1.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">1301</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Market​ID</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;color:#002b50;" | 
+| style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:0.5pt solid #668096;border-right:1.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Identifies the market which lists and trades the instrument.</span>
+|-
+| colspan="3"  style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:1.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">15</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Currency</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;color:#002b50;" | 
+| style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:0.5pt solid #668096;border-right:1.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Identifies currency used for Qty. Absence of this field is interpreted as the default (base or left side of the pair). It is recommended that systems provide this currency value to avoid confusion.m_securitylist</span>
+|-
+| colspan="3"  style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:1.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">58</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Text</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;color:#002b50;" | 
+| style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:0.5pt solid #668096;border-right:1.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Comment, instructions, or other identifying information.</span>
+|-
+| colspan="3"  style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:1.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">263</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Subscription​Request​Type</span>
+| style="background-color:#e5e9ed;border:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;color:#002b50;" | 
+| style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:0.5pt solid #668096;border-left:0.5pt solid #668096;border-right:1.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Subscribe or unsubscribe for security status to security specified in request.</span>
+
+<span style="color:#002b50;">0 = Snapshot</span>
+|-
+| colspan="4"  style="background-color:#ffffff;border-top:3pt solid #ffa600;border-bottom:0.5pt solid #668096;border-left:1.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">''Standard​Trailer''</span>
+| style="background-color:#ffffff;border-top:3pt solid #ffa600;border-bottom:0.5pt solid #668096;border-left:0.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Y</span>
+| style="background-color:#ffffff;border-top:3pt solid #ffa600;border-bottom:0.5pt solid #668096;border-left:0.5pt solid #668096;border-right:1.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;color:#002b50;" | 
+|-
+| style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:1.5pt solid #668096;border-left:1.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;"></span>
+| style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:1.5pt solid #668096;border-left:0.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;"></span>
+| style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:1.5pt solid #668096;border-left:0.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;color:#002b50;" | 
+| style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:1.5pt solid #668096;border-left:0.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;" | <span style="color:#002b50;">Security​List​Request</span>
+| style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:1.5pt solid #668096;border-left:0.5pt solid #668096;border-right:0.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;color:#002b50;" | 
+| style="background-color:#e5e9ed;border-top:0.5pt solid #668096;border-bottom:1.5pt solid #668096;border-left:0.5pt solid #668096;border-right:1.5pt solid #668096;padding-top:0.15cm;padding-bottom:0.15cm;padding-left:0.148cm;padding-right:0.15cm;color:#002b50;" | 
+|-
+|}
+
+
+
