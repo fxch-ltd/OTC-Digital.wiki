@@ -16,8 +16,7 @@ The specific attributes of this type of Quotes are:
 - Quotes are "Private" (only shown to ONE Users)
  
 
-
-Accepted messages on this session are:
+Typical message scenarios for this model:
 
 LPs | <---> | Crypto-RFQ
 ----|:---:|-----------
