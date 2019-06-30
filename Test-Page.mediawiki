@@ -46,3 +46,66 @@ NONE = No Security Type
 |Y
 |
 |}
+
+-----------------
+
+{| class="wikitable"
+!colspan="5"|Security​List​Request
+|-
+! scope="col"; colspan="2"|Tag
+! scope="col"|Name
+! scope="col"|Req'd
+! scope="col"|Decription
+|-
+|colspan="3"|StandardHeader
+|Y
+|MsgType = x
+|-
+|colspan="2"|320
+|Security​Req​ID
+|Y
+|Unique ID of a Security Definition Request.
+|-
+|colspan="2"|559
+|Security​List​Request​Type
+|Y
+|Type of Security List Request being made <br />
+1 = SecurityType and/or CFICode <br />
+4 = All Securities
+|-
+|colspan="2"|1470
+|Security​List​Type
+|
+|Indentifies a list type <br />
+2 = Trading List
+|-
+|colspan="2"|1301
+|Market​ID
+|
+|Identifies the market which lists and trades the instrument.
+|-
+|colspan="2"|15
+|Currency
+|
+|Identifies currency used for Qty. Absence of this field is interpreted as the default (base or left side of the pair). <br />
+It is recommended that systems provide this currency value to avoid confusion.m_securitylist
+|-
+|colspan="2"|58
+|Text
+|
+|Comment, instructions, or other identifying information.
+|-
+|colspan="2"|263
+|Subscription​Request​Type
+|
+|Subscribe or unsubscribe for security status to security specified in request. <br />
+0 = Snapshot
+|-
+|colspan="3"|Standard​Trailer
+|Y
+|
+|}
+
+
+
+
