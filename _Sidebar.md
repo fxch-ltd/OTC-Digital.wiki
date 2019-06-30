@@ -3,6 +3,6 @@
 #### [FIX Sessions handling](https://github.com/fxch-ltd/OTC-Digital/wiki/FIX-Sessions-handling)
 #### [Messages common to All gateways](https://github.com/fxch-ltd/OTC-Digital/wiki/Messages-common-to-All-gateways)
 #### [Liquidity Providers (LPs) Gateway](https://github.com/fxch-ltd/OTC-Digital/wiki/Liquidity-Providers-(LPs)-Gateway)
-    Quote Request
-
+* Quote Request
+* Quote
 #### [Users and Intermediaries (U&I) Gateway](https://github.com/fxch-ltd/OTC-Digital/wiki)
