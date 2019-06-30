@@ -1,30 +1,14 @@
 {| class="wikitable"
 !colspan="5"|SecurityList
 |-
-|colspan="2"|Tag
-|Name
-|Req'd
-|Decription
+! scope="col"; colspan="2"|Tag
+! scope="col"|Name
+! scope="col"|Req'd
+! scope="col"|Decription
 |-
 |colspan="3"|StandardHeader
 |Y
-|MsgType = R
-|-
-|colspan="2"|964
-|Security​Report​ID
-|
-|Identifies a Security List message.
-|-
-|colspan="2"|1465
-|Security​List​ID
-|
-|Identifies a specific Security List Entry
-|-
-|colspan="2"|1470
-|Security​List​Type
-|
-|Identifies a list type <br />
-2 = Trading List
+|MsgType = y
 |-
 |colspan="2"|560
 |Security​Request​Result
@@ -32,21 +16,6 @@
 |Result of the Security Request identified by the SecurityReqID <br />
 1 = Invalid or unsupported request <br />
 2 = No instruments found that match selection criteria
-|-
-|colspan="2"|60
-|Transact​Time
-|
-|Timestamp when the business transaction represented by the message occurred.
-|-
-|colspan="2"|393
-|Tot​No​Related​Sym
-|
-|Used to indicate the total number of securities being returned for this request. Used in the event that message fragmentation is required.
-|-
-|colspan="2"|1301
-|Market​ID
-|
-|Identifies the market which lists and trades the instrument.
 |-
 |colspan="3"|Component block < Sec​List​Grp >
 |
@@ -62,47 +31,18 @@
 |
 |-
 | >>
-|55
-|Symbol
-|
-|Common, "human understood" representation of the security. <br />
-SecurityID value can be specified if no symbol exists (e.g. non-exchange traded Collective Investment Vehicles) <br />
-Use "[N/A]" for products which do not have a symbol.
-|-
-| >>
 |167
 |Security​Type
 |
 |It is recommended that CFICode be used instead of SecurityType for non-Fixed Income instruments.
 Required for Fixed Income. <br />
-Refer to Volume 7 - Fixed Income Futures and Options should be specified using the CFICode[461] field instead of SecurityType[167] (Refer to Volume 7 - Recommendations and Guidelines for Futures and Options Markets.) <br />
 CASH = Cash <br />
 FXFWD = FX Forward <br />
 FXSPOT = FX Spot <br />
 FXSWAP = FX Swap <br />
 NONE = No Security Type
 |-
-| >>
-|969
-|Min​Price​Increment
-|
-|Minimum price increment for the instrument. Could also be used to represent tick value.
-|-
-| >>
-|15
-|Currency
-|
-|Identifies currency used for Qty. Absence of this field is interpreted as the default (base or left side of the pair). <br />
-It is recommended that systems provide this currency value to avoid confusion.
-|-
-| >>
-|58
-|Text
-|
-|Comment, instructions, or other identifying information.
-|-
 |colspan="3"|Standard​Trailer
 |Y
 |
 |}
-
