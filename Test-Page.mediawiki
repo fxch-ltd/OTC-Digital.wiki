@@ -65,7 +65,8 @@
 |55
 |Symbol
 |
-|Common, "human understood" representation of the security. SecurityID value can be specified if no symbol exists (e.g. non-exchange traded Collective Investment Vehicles)
+|Common, "human understood" representation of the security. <br />
+SecurityID value can be specified if no symbol exists (e.g. non-exchange traded Collective Investment Vehicles) <br />
 Use "[N/A]" for products which do not have a symbol.
 |-
 | >>
@@ -73,12 +74,12 @@ Use "[N/A]" for products which do not have a symbol.
 |Security​Type
 |
 |It is recommended that CFICode be used instead of SecurityType for non-Fixed Income instruments.
-Required for Fixed Income. Refer to Volume 7 - Fixed Income
-Futures and Options should be specified using the CFICode[461] field instead of SecurityType[167] (Refer to Volume 7 - Recommendations and Guidelines for Futures and Options Markets.)
-CASH = Cash
-FXFWD = FX Forward
-FXSPOT = FX Spot
-FXSWAP = FX Swap
+Required for Fixed Income. <br />
+Refer to Volume 7 - Fixed Income Futures and Options should be specified using the CFICode[461] field instead of SecurityType[167] (Refer to Volume 7 - Recommendations and Guidelines for Futures and Options Markets.) <br />
+CASH = Cash <br />
+FXFWD = FX Forward <br />
+FXSPOT = FX Spot <br />
+FXSWAP = FX Swap <br />
 NONE = No Security Type
 |-
 | >>
