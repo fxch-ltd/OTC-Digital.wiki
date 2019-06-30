@@ -7,7 +7,7 @@
 |Decription
 |-
 |colspan="3"|StandardHeader
-|Yes
+|Y
 |MsgType = R
 |-
 |colspan="2"|964
