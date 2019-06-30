@@ -88,7 +88,7 @@ NONE = No Security Type
 |Currency
 |
 |Identifies currency used for Qty. Absence of this field is interpreted as the default (base or left side of the pair). <br />
-It is recommended that systems provide this currency value to avoid confusion.m_securitylist
+It is recommended that systems provide this currency value to avoid confusion.
 |-
 |colspan="2"|58
 |Text
