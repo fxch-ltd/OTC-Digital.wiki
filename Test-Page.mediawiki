@@ -23,14 +23,14 @@
 |colspan="2"|1470
 |Security​List​Type
 |
-|Identifies a list type
+|Identifies a list type <br />
 2 = Trading List
 |-
 |colspan="2"|560
 |Security​Request​Result
 |
-|Result of the Security Request identified by the SecurityReqID
-1 = Invalid or unsupported request
+|Result of the Security Request identified by the SecurityReqID <br />
+1 = Invalid or unsupported request <br />
 2 = No instruments found that match selection criteria
 |-
 |colspan="2"|60
@@ -92,7 +92,8 @@ NONE = No Security Type
 |15
 |Currency
 |
-|Identifies currency used for Qty. Absence of this field is interpreted as the default (base or left side of the pair). It is recommended that systems provide this currency value to avoid confusion.
+|Identifies currency used for Qty. Absence of this field is interpreted as the default (base or left side of the pair). <br />
+It is recommended that systems provide this currency value to avoid confusion.
 |-
 | >>
 |58
