@@ -25,7 +25,7 @@ In some markets it is the practice to request quotes from brokers prior to place
 |-
 |colspan="3"|StandardHeader
 |Y
-|MsgType = y
+|MsgType = R
 |-
 |colspan="2"|131
 |Quote​Req​ID
