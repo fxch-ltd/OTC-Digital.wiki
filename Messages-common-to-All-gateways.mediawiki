@@ -6,10 +6,14 @@
 Message flow
 
 {|
+! User
+! ↔
 ! System
 ! ↔
 ! LP
 |-
+|SecurityListRequest
+|⇢
 |SecurityListRequest
 |⇢
 |
@@ -17,10 +21,12 @@ Message flow
 |
 |⇠
 |SecurityList
+|⇠
+|SecurityList
 |-
 |}
 
-The SecurityListRequest message is used by the Crypto-RFQ system to ask an LP for a list of securities that he supports and is able to quote.
+The SecurityListRequest message is used by the Crypto-RFQ system to ask an LP for a list of securities that he supports and is able to quote, or by U&I to get a list of all tradeable currency pairs.
 Subscription for security list will always be a snapshot, specified in the SubscriptionRequestType[263]=0 field on the message.
 SecurityListRequestType[559] field can be used to specify a filter criteria for the request. Valid values are: <br /> 
 ¤ 1 = SecurityType <s>and/or CFICode</s>  <br />
