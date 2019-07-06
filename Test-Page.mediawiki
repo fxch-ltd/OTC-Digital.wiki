@@ -201,101 +201,121 @@ Use "[N/A]" for products which do not have a symbol.
 |It is recommended that CFICode be used instead of SecurityType for non-Fixed Income instruments.
 Required for Fixed Income. Refer to Volume 7 - Fixed Income
 Futures and Options should be specified using the CFICode[461] field instead of SecurityType[167] (Refer to Volume 7 - Recommendations and Guidelines for Futures and Options Markets.) <br />
-CASH = Cash
-FXFWD = FX Forward
-FXSPOT = FX Spot
-FXSWAP = FX Swap
-NONE = No Security Type
-969
-Min​Price​Increment
-
-Minimum price increment for the instrument. Could also be used to represent tick value.
-63
-Settl​Type
-
-Indicates order settlement period. If present, SettlDate (64) overrides this field. If both SettlType (63) and SettDate (64) are omitted, the default for SettlType (63) is 0 (Regular)
+CASH = Cash <br />
+FXFWD = FX Forward <br />
+FXSPOT = FX Spot <br />
+FXSWAP = FX Swap <br />
+NONE = No Security Type <br />
+|-
+|colspan="2"|969
+|Min​Price​Increment
+|
+|Minimum price increment for the instrument. Could also be used to represent tick value.
+|-
+|colspan="2"|63
+|Settl​Type
+|
+|Indicates order settlement period. If present, SettlDate (64) overrides this field. If both SettlType (63) and SettDate (64) are omitted, the default for SettlType (63) is 0 (Regular)
 Regular is defined as the default settlement period for the particular security.
-Additionally the following patterns may be uses as well as enum values
-Dx = FX tenor expression for "days", e.g. "D5", where "x" is any integer > 0
-Wx = FX tenor expression for "weeks", e.g. "W13", where "x" is any integer > 0
-Noted that tenors expressed using Dx, and Wx values do not denote business days, but calendar days.
-0 = Regular / FX Spot settlement (T+1 or T+2 depending on currency)
-1 = Cash (TOD / T+0)
-2 = Next Day (TOM / T+1)
+Additionally the following patterns may be uses as well as enum values <br />
+Dx = FX tenor expression for "days", e.g. "D5", where "x" is any integer > 0 <br />
+Wx = FX tenor expression for "weeks", e.g. "W13", where "x" is any integer > 0 <br />
+Noted that tenors expressed using Dx, and Wx values do not denote business days, but calendar days. <br />
+0 = Regular / FX Spot settlement (T+1 or T+2 depending on currency) <br />
+1 = Cash (TOD / T+0) <br />
+2 = Next Day (TOM / T+1) <br />
 B = Broken date - for FX expressing non-standard tenor, SettlDate (64) must be specified
-64
-Settl​Date
-
-Can be used with forex quotes to specify a specific "value date".
+|-
+|colspan="2"|64
+|Settl​Date
+|
+|Can be used with forex quotes to specify a specific "value date".
 For NDFs this is required.
-193
-Settl​Date2
-
-Can be used with OrdType = "Forex - Swap" to specify the "value date" for the future portion of a F/X swap.
-15
-Currency
-
-Can be used to specify the currency of the quoted prices. May differ from the 'normal' trading currency of the instrument being quoted
-1
-Account
-
-Account mnemonic as agreed between Clearing and institution.
-132
-Bid​Px
-
-If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
-133
-Offer​Px
-
-If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
-134
-Bid​Size
-
-Specifies the bid size. If MinBidSize is specified, BidSize is interpreted to contain the maximum bid size.
-135
-Offer​Size
-
-Specified the offer size. If MinOfferSize is specified, OfferSize is interpreted to contain the maximum offer size.
-110
-Min​Qty
-
-For use in private/directed quote negotiations.
-62
-Valid​Until​Time
-
-The time when the quote will expire
-188
-Bid​Spot​Rate
-
-May be applicable for F/X quotes
-190
-Offer​Spot​Rate
-
-May be applicable for F/X quotes
-189
-Bid​Forward​Points
-
-May be applicable for F/X quotes
-191
-Offer​Forward​Points
-
-May be applicable for F/X quotes
-60
-Transact​Time
-
-Timestamp when the business transaction represented by the message occurred.
-775
-Booking​Type
-
-Method for booking out this order. Used when notifying a broker that an order to be settled by that broker is to be booked out as an OTC derivative (e.g. CFD or similar).
-0 = Regular booking (Cash)
-1 = CFD (Contract for difference)
-58
-Text
-
-Free format text string
+|-
+|colspan="2"|193
+|Settl​Date2
+|
+|Can be used with OrdType = "Forex - Swap" to specify the "value date" for the future portion of a F/X swap.
+|-
+|colspan="2"|15
+|Currency
+|
+|Can be used to specify the currency of the quoted prices. May differ from the 'normal' trading currency of the instrument being quoted
+|-
+|colspan="2"|1
+|Account
+|
+|Account mnemonic as agreed between Clearing and institution.
+|-
+|colspan="2"|132
+|Bid​Px
+|
+|If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
+|-
+|colspan="2"|133
+|Offer​Px
+|
+|If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
+|-
+|colspan="2"|134
+|Bid​Size
+|
+|Specifies the bid size. If MinBidSize is specified, BidSize is interpreted to contain the maximum bid size.
+|-
+|colspan="2"|135
+|Offer​Size
+|
+|Specified the offer size. If MinOfferSize is specified, OfferSize is interpreted to contain the maximum offer size.
+|-
+|colspan="2"|110
+|Min​Qty
+|
+|For use in private/directed quote negotiations.
+|-
+|colspan="2"|62
+|Valid​Until​Time
+|
+|The time when the quote will expire
+|-
+|colspan="2"|188
+|Bid​Spot​Rate
+|
+|May be applicable for F/X quotes
+|-
+|colspan="2"|190
+|Offer​Spot​Rate
+|
+|May be applicable for F/X quotes
+|-
+|colspan="2"|189
+|Bid​Forward​Points
+|
+|May be applicable for F/X quotes
+|-
+|colspan="2"|191
+|Offer​Forward​Points
+|
+|May be applicable for F/X quotes
+|-
+|colspan="2"|60
+|Transact​Time
+|
+|Timestamp when the business transaction represented by the message occurred.
+|-
+|colspan="2"|775
+|Booking​Type
+|
+|Method for booking out this order. Used when notifying a broker that an order to be settled by that broker is to be booked out as an OTC derivative (e.g. CFD or similar). <br />
+0 = Regular booking (Cash) <br />
+1 = CFD (Contract for difference) <br />
+|-
+|colspan="2"|58
+|Text
+|
+|Free format text string
 Can be used to elaborate on the reject reason
-Standard​Trailer
-Y
-
-
+|-
+|colspan="3"|Standard​Trailer
+|Y
+|
+|}
