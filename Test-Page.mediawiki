@@ -61,13 +61,11 @@ NONE = No Security Type
 |Y
 |MsgType = S
 |-
-
-
-131
-Quote​Req​ID
-
-Required when quote is in response to a Quote Request message
-117
+|colspan="2"|131
+|Quote​Req​ID
+|
+|Required when quote is in response to a Quote Request message
+|colspan="2"|117
 Quote​ID
 Y
 Unique identifier for quote
