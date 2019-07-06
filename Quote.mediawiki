@@ -1,0 +1,274 @@
+The Quote message is used as the response to a Quote Request or a Quote Response message in both indicative, tradeable, and restricted tradeable quoting markets.
+
+
+
+{| class="wikitable"
+!colspan="5"|Quote
+|-
+! scope="col"; colspan="2"|Tag
+! scope="col"|Name
+! scope="col"|Req'd
+! scope="col"|Decription
+|-
+|colspan="3"|StandardHeader
+|Y
+|MsgType = S
+|-
+|colspan="2"|131
+|Quote​Req​ID
+|
+|Required when quote is in response to a Quote Request message
+|-
+|colspan="2"|117
+|Quote​ID
+|Y
+|Unique identifier for quote
+|-
+|colspan="2"|1166
+|Quote​Msg​ID
+|Y
+|Optionally used to supply a message identifier for a quote.
+|-
+|colspan="2"|537
+|Quote​Type
+|Y
+|Quote Type
+If not specified, the default is an indicative quote <br />
+0 = Indicative <br />
+1 = Tradeable
+|-
+|colspan="2"|1171
+|Private​Quote
+|
+|Used to indicate whether a private negotiation is requested or if the response should be public. Only relevant in markets supporting both Private and Public quotes. If field is not provided in message, the model used must be bilaterally agreed. <br />
+N = Public Quote (All Users) <br />
+Y = Private Quote (1 Specific User)
+|-
+|colspan="3"|Component block < Quot​Qual​Grp >
+|
+|
+|-
+|colspan="2"|735
+|No​Quote​Qualifiers
+|
+|Number of repeating groups of QuoteQualifiers (695).
+|-
+| >>
+|695
+|Quote​Qualifier
+|
+|Required if NoQuoteQualifiers > 1 <br />
+A = All or None (AON)
+|-
+|colspan="2"|301
+|Quote​Response​Level
+|
+|Level of Response requested from receiver of quote messages. <br />
+0 = No Acknowledgement <br />
+1 = Acknowledge only negative or erroneous quotes
+|-
+|colspan="3"|Component block < Parties >
+|
+|
+|-
+|colspan="2"|453
+|No​Party​IDs
+|
+|Repeating group below should contain unique combinations of PartyID, PartyIDSource, and PartyRole
+|-
+|>>
+|448
+|Party​ID
+|
+|Used to identify source of PartyID. Required if PartyIDSource is specified. Required if NoPartyIDs > 0.
+|-
+|>>
+|452
+|Party​Role
+|
+|Identifies the type of PartyID (e.g. Executing Broker). Required if NoPartyIDs > 0. <br />
+1 = Executing Firm (formerly FIX 4.2 ExecBroker) <br />
+3 = Client ID (formerly FIX 4.2 ClientID) <br />
+4 = Clearing Firm (formerly FIX 4.2 ClearingFirm) <br />
+16 = Executing System <br />
+21 = Clearing Organization <br />
+22 = Exchange <br />
+28 = Custodian <br />
+35 = Liquidity provider <br />
+49 = Asset Manager <br />
+56 = Acceptable Counterparty <br />
+66 = Market Maker <br />
+67 = Investment Firm <br />
+73 = Execution Venue <br />
+75 = Location ID <br />
+76 = Desk ID <br />
+79 = Prime Broker providing General Trade Services <br />
+83 = Clearing Account <br />
+84 = Acceptable Settling Counterparty <br />
+|-
+|colspan="3"|Component block < Ptys​Sub​Grp >
+|
+|
+|-
+|>>
+|802
+|No​Party​Sub​IDs
+|
+|Number of PartySubID (523)and PartySubIDType (803) entries
+|-
+|>>
+|523
+|Party​Sub​ID
+|
+|Sub-identifier (e.g. Clearing Account for PartyRole (452)=Clearing Firm, Locate ID # for PartyRole=Locate/Lending Firm, etc). Not required when using PartyID (448), PartyIDSource (447), and PartyRole.
+|-
+|>>
+|803
+|Party​Sub​IDType
+|
+|Type of PartySubID (523) value
+4000+ = Reserved and available for bi-laterally agreed upon user defined values <br />
+1 = Firm <br />
+2 = Person <br />
+3 = System <br />
+5 = Full legal name of firm <br />
+13 = Regulatory status (for confirmation purposes) <br />
+28 = Market maker <br />
+29 = Eligible counterparty <br />
+30 = Professional client <br />
+32 = Execution venue <br />
+|-
+|colspan="3"|Component block < Instrument >
+|Y
+|
+|-
+|colspan="2"|55
+|Symbol
+|
+|Common, "human understood" representation of the security. SecurityID value can be specified if no symbol exists (e.g. non-exchange traded Collective Investment Vehicles)
+Use "[N/A]" for products which do not have a symbol.
+|-
+|colspan="2"|167
+|Security​Type
+|
+|It is recommended that CFICode be used instead of SecurityType for non-Fixed Income instruments.
+Required for Fixed Income. Refer to Volume 7 - Fixed Income
+Futures and Options should be specified using the CFICode[461] field instead of SecurityType[167] (Refer to Volume 7 - Recommendations and Guidelines for Futures and Options Markets.) <br />
+CASH = Cash <br />
+FXFWD = FX Forward <br />
+FXSPOT = FX Spot <br />
+FXSWAP = FX Swap <br />
+NONE = No Security Type <br />
+|-
+|colspan="2"|969
+|Min​Price​Increment
+|
+|Minimum price increment for the instrument. Could also be used to represent tick value.
+|-
+|colspan="2"|63
+|Settl​Type
+|
+|Indicates order settlement period. If present, SettlDate (64) overrides this field. If both SettlType (63) and SettDate (64) are omitted, the default for SettlType (63) is 0 (Regular)
+Regular is defined as the default settlement period for the particular security.
+Additionally the following patterns may be uses as well as enum values <br />
+Dx = FX tenor expression for "days", e.g. "D5", where "x" is any integer > 0 <br />
+Wx = FX tenor expression for "weeks", e.g. "W13", where "x" is any integer > 0 <br />
+Noted that tenors expressed using Dx, and Wx values do not denote business days, but calendar days. <br />
+0 = Regular / FX Spot settlement (T+1 or T+2 depending on currency) <br />
+1 = Cash (TOD / T+0) <br />
+2 = Next Day (TOM / T+1) <br />
+B = Broken date - for FX expressing non-standard tenor, SettlDate (64) must be specified
+|-
+|colspan="2"|64
+|Settl​Date
+|
+|Can be used with forex quotes to specify a specific "value date".
+For NDFs this is required.
+|-
+|colspan="2"|193
+|Settl​Date2
+|
+|Can be used with OrdType = "Forex - Swap" to specify the "value date" for the future portion of a F/X swap.
+|-
+|colspan="2"|15
+|Currency
+|
+|Can be used to specify the currency of the quoted prices. May differ from the 'normal' trading currency of the instrument being quoted
+|-
+|colspan="2"|1
+|Account
+|
+|Account mnemonic as agreed between Clearing and institution.
+|-
+|colspan="2"|132
+|Bid​Px
+|
+|If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
+|-
+|colspan="2"|133
+|Offer​Px
+|
+|If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
+|-
+|colspan="2"|134
+|Bid​Size
+|
+|Specifies the bid size. If MinBidSize is specified, BidSize is interpreted to contain the maximum bid size.
+|-
+|colspan="2"|135
+|Offer​Size
+|
+|Specified the offer size. If MinOfferSize is specified, OfferSize is interpreted to contain the maximum offer size.
+|-
+|colspan="2"|110
+|Min​Qty
+|
+|For use in private/directed quote negotiations.
+|-
+|colspan="2"|62
+|Valid​Until​Time
+|
+|The time when the quote will expire
+|-
+|colspan="2"|188
+|Bid​Spot​Rate
+|
+|May be applicable for F/X quotes
+|-
+|colspan="2"|190
+|Offer​Spot​Rate
+|
+|May be applicable for F/X quotes
+|-
+|colspan="2"|189
+|Bid​Forward​Points
+|
+|May be applicable for F/X quotes
+|-
+|colspan="2"|191
+|Offer​Forward​Points
+|
+|May be applicable for F/X quotes
+|-
+|colspan="2"|60
+|Transact​Time
+|
+|Timestamp when the business transaction represented by the message occurred.
+|-
+|colspan="2"|775
+|Booking​Type
+|
+|Method for booking out this order. Used when notifying a broker that an order to be settled by that broker is to be booked out as an OTC derivative (e.g. CFD or similar). <br />
+0 = Regular booking (Cash) <br />
+1 = CFD (Contract for difference) <br />
+|-
+|colspan="2"|58
+|Text
+|
+|Free format text string
+Can be used to elaborate on the reject reason
+|-
+|colspan="3"|Standard​Trailer
+|Y
+|
+|}
