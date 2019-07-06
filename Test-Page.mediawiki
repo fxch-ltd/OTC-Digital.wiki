@@ -17,7 +17,7 @@
 1 = Invalid or unsupported request <br />
 2 = No instruments found that match selection criteria
 |-
-|colspan="3"|Component block < Sec​List​Grp >
+|colspan="3"| <nowiki> Component block <Sec​List​Grp> </nowiki>
 |
 |
 |-
@@ -26,7 +26,7 @@
 |
 |Specifies the number of repeating symbols (instruments) specified
 |-
-|colspan="3"|Component block < Instrument >
+|colspan="3"| <nowiki>Component block <Instrument> </nowiki>
 |
 |
 |-
