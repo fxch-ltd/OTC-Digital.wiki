@@ -6,3 +6,99 @@ Failure to acknowledge an execution report on a quote within a reasonable time (
 Execution Report Acknowledgement format is as follows
 
 The Execution Report Acknowledgement message is required to notify the system, ECN that an electronically received execution has either been accepted.
+
+{| class="wikitable"
+!colspan="5"|ExecutionAcknowledgement
+|-
+! scope="col"; colspan="2"|Tag
+! scope="col"|Name
+! scope="col"|Req'd
+! scope="col"|Decription
+|-
+|colspan="3"|StandardHeader
+|Y
+|MsgType = BN
+|-
+|colspan="2"|37
+|Order​ID
+|Y
+|Unique identifier for Order as assigned by system, ECN. Uniqueness must be guaranteed (best practice = embedding a date within the OrderID field to assure uniqueness across days).
+|-
+|colspan="2"|11
+|Cl​Ord​ID
+|
+|Conditionally required if the Execution Report message contains a ClOrdID.
+|-
+|colspan="2"|1036
+|Exec​Ack​Status
+|Y
+|Indicates the status of the execution acknowledgement. The "received, not yet processed" is an optional intermediary status that can be used to notify the counterparty that the Execution Report has been received.<br />
+1 = Accepted
+|-
+|colspan="2"|17
+|Exec​ID
+|Y
+|The ExecID of the Execution Report being acknowledged.
+|-
+|colspan="3"|Component block <nowiki><Instrument></nowiki>
+|Y
+|
+|-
+|colspan="2"|55
+|Symbol
+|
+|Common, "human understood" representation of the security. SecurityID value can be specified if no symbol exists (e.g. non-exchange traded Collective Investment Vehicles)
+Use "[N/A]" for products which do not have a symbol.
+|-
+|colspan="2"|167
+|Security​Type
+|
+|It is recommended that CFICode be used instead of SecurityType for non-Fixed Income instruments.
+Required for Fixed Income. Refer to Volume 7 - Fixed Income
+Futures and Options should be specified using the CFICode[461] field instead of SecurityType[167] (Refer to Volume 7 - Recommendations and Guidelines for Futures and Options Markets.) <br />
+CASH = Cash <br />
+FXFWD = FX Forward <br />
+FXSPOT = FX Spot <br />
+FXSWAP = FX Swap <br />
+NONE = No Security Type
+|-
+|colspan="2"|969
+|Min​Price​Increment
+|
+|Minimum price increment for the instrument. Could also be used to represent tick value.
+|-
+|colspan="2"|54
+|Side
+|Y
+|Side of order (see Volume : "Glossary" for value definitions) <br />
+1 = Buy <br />
+2 = Sell
+|-
+|colspan="3"|Component block <nowiki><Order​Qty​Data></nowiki>
+|Y
+|
+|-
+|colspan="2"|38
+|Order​Qty
+|Y
+|One of CashOrderQty, OrderQty, or (for CIV only) OrderPercent is required. Note that unless otherwise specified, only one of CashOrderQty, OrderQty, or OrderPercent should be specified.
+|-
+|colspan="2"|32
+|Last​Qty
+|Y
+|Conditionally required if specified on the Execution Report
+|-
+|colspan="2"|31
+|Last​Px
+|Y
+|Conditionally Required if specified on the Execution Report
+|-
+|colspan="2"|58
+|Text
+|
+|Conditionally required if DKReason = "other"
+|-
+|colspan="3"|Standard​Trailer
+|Y
+|
+|}
