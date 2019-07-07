@@ -17,7 +17,7 @@
 1 = Invalid or unsupported request <br />
 2 = No instruments found that match selection criteria
 |-
-|colspan="3"| <nowiki> Component block <Sec​List​Grp>&#160</nowiki>
+|colspan="3"| <nowiki>Component block <Sec​List​Grp> </nowiki>
 |
 |
 |-
