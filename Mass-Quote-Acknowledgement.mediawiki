@@ -1,0 +1,11 @@
+======FIX: Mass Quote Acknowledgement is used as the application level response to a Mass Quote message.======
+
+
+===Mass Quote Acknowledgement===
+Mass Quote Acknowledgement is used in response to a Mass Quote message. The Mass Quote Acknowledgement reports the reason an entire quote is rejected with (QuoteRejectReason[300]), or in the event that one quote entry is rejected, with (QuoteEntryRejectReason[368]).
+Users can set the level of response to a Mass Quote message using the QuoteResponseLevel[301] field.
+The Mass Quote Acknowledgement message format is as follows:
+
+Mass Quote Acknowledgement is used as the application level response to a Mass Quote message.
+
+
