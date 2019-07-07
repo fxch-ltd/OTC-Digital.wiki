@@ -9,3 +9,67 @@ Market participants may need to query the status of their current quotes. To sup
 
 The quote status request message is used for the following purposes in markets that employ tradeable or restricted tradeable quotes:
 - For the issuer of a quote after a QuoteCancel for example to query the status of that quote (using the QuoteID).
+
+
+
+{| class="wikitable"
+!colspan="5"|QuoteStatusRequest
+|-
+! scope="col"; colspan="2"|Tag
+! scope="col"|Name
+! scope="col"|Req'd
+! scope="col"|Decription
+|-
+|colspan="3"|StandardHeader
+|Y
+|MsgType = a
+|-
+|colspan="2"|649
+|Quote​Status​Req​ID
+|
+|Unique identifier for Quote Status Request.
+|-
+|colspan="2"|117
+|Quote​ID
+|
+|Maps to:<br />
+- QuoteID(117) of a single Quote <br />
+- QuoteEntryID(299) of a Mass Quote.
+|-
+|colspan="3"|Component block <nowiki><Instrument></nowiki>
+|
+|
+|-
+|colspan="2"|55
+|Symbol
+|
+|Common, "human understood" representation of the security. SecurityID value can be specified if no symbol exists (e.g. non-exchange traded Collective Investment Vehicles)
+Use "[N/A]" for products which do not have a symbol.
+|-
+|colspan="2"|167
+|Security​Type
+|
+|It is recommended that CFICode be used instead of SecurityType for non-Fixed Income instruments.
+Required for Fixed Income. Refer to Volume 7 - Fixed Income
+Futures and Options should be specified using the CFICode[461] field instead of SecurityType[167] (Refer to Volume 7 - Recommendations and Guidelines for Futures and Options Markets.) <br />
+CASH = Cash <br />
+FXFWD = FX Forward <br />
+FXSPOT = FX Spot <br />
+FXSWAP = FX Swap <br />
+NONE = No Security Type
+|-
+|colspan="2"|969
+|Min​Price​Increment
+|
+|Minimum price increment for the instrument. Could also be used to represent tick value.
+|-
+|colspan="2"|1
+|Account
+|
+|Account mnemonic as agreed between Clearing and institution.
+|-
+|colspan="3"|Standard​Trailer
+|Y
+|
+|
+|}
