@@ -5,4 +5,5 @@
 #### [Liquidity Providers (LPs) Gateway](https://github.com/fxch-ltd/OTC-Digital/wiki/Liquidity-Providers-(LPs)-Gateway)
 * Quote Request
 * Quote
+* Quotte Request Reject
 #### [Users and Intermediaries (U&I) Gateway](https://github.com/fxch-ltd/OTC-Digital/wiki)
