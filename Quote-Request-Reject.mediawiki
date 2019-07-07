@@ -1,0 +1,6 @@
+======FIX: The Quote Request Reject message is used to reject Quote Request messages for all quoting models.======
+
+The Quote Request Reject message is used to reject Quote Request messages for various reasons that will be indicated in the QuoteRequestRejectReason (658) field. It is possible to reject only part of a Quote Request, for example one or more Instruments, and start quoting all the rest.
+The quote request reject message format is as follows:
+
+
