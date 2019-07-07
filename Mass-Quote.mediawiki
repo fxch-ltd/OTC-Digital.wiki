@@ -1,0 +1,42 @@
+======FIX: The Mass Quote message can contain quotes for multiple securities to support applications that allow for the mass quoting of an option series. Two levels of repeating groups have been provided to minimize the amount of data required to submit a set of quotes for a class of options (e.g. all option series for IBM).======
+
+Mass Quote
+The Mass Quote message can contain quotes for single or multiple layers on single or multiple instruments. This makes sense for Quotes affected by the same underlying (e.g. Quotes of multiple BTC/USD sizes). The repeating group minimizes the amount of data required to submit a set of Quotes.
+A QuoteSet specifies the level of repeating fields for the Mass Quote message.  It represents a group of related bid/ask quotes generally in the same currency pair. The UnderlyingInstrument component group is used to tie the QuoteSet and avoid repeating the Instrument in the “Instrument” component Group of the QuoteEntryGrp.
+Each QuoteSet contains an optional repeating group of QuoteEntries which can represent each size/layer of the same currency pair.
+The grouping of quotes is as follows:
+NoQuoteSets – specifies the number of sets of quotes contained in the message
+	QuoteSetID – Is a unique ID given to the quote set
+	(Information regarding the security to which all of the quotes in this QuoteSet will belong)
+	TotNoQuoteEntries – defines the number of quotes for the QuoteSet
+	NoQuoteEntries – defines the number of quotes contained within this message for this quote set (in the unlikely case of message needing to be split) 
+		QuoteEntryID – Unique ID given to a specific quote entry
+		(Information regarding the specific quote, bid/ask size and price)
+In a scenario where BTC/USD would be quoted for 1, 5 and 10 BTC, a User should bundle all 3 prices in one Mass Quote message.
+In this case, Quote Sets and Quote Entries would look like this:
+QuoteID = 245
+	QuoteSetID 1	UnderlyingInstrument = BTC/JPY
+		QuoteEntryID 1	BidPx = 983,850 OfferPx = 983,890 BidSize = 1 OfferSize = 1
+		QuoteEntryID 2	BidPx = 983,820 OfferPx = 983,910 BidSize = 5 OfferSize = 5
+		QuoteEntryID 3	BidPx = 983,750 OfferPx = 983,960 BidSize = 10 OfferSize = 10
+
+In theory, additional Quote Sets could be used to quote BTC/USD, BTC/EUR etc. but the complexity and the likelihood of non simultaneous price changes makes it uneconomical. A notable exception is the extension of Quotes for Stablecoin versions of the same currency pair.
+The usage of UnderlyingInstrument and UndSecAltIDGrp allows to quote identical prices for e.g. BTC/USD, BTC/USDC and BTC/TUSD, while a second QuoteSetID could show different prices for BTC/USDT. Quote Sets and Quote Entries would look like this:
+QuoteID = 352
+	QuoteSetID 1	UnderlyingSymbol = BTC/USD    UndSecAltID = BTC/USDC, BTC/TUSD
+QuoteEntryID 1	BidPx = 8,540 OfferPx = 8,542 BidSize = 1 OfferSize = 1
+QuoteEntryID 2	BidPx = 8,537 OfferPx = 8,548 BidSize = 5 OfferSize = 5
+QuoteEntryID 3	BidPx = 8,530 OfferPx = 8,558 BidSize = 10 OfferSize = 10
+	QuoteSetID 2	UnderlyingSymbol = BTC/USDT
+		QuoteEntryID 4 BidPx = 8,642 OfferPx = 8,644 BidSize = 1 OfferSize = 1
+QuoteEntryID 5	BidPx = 8,639 OfferPx = 8,650 BidSize = 5 OfferSize = 5
+QuoteEntryID 6	BidPx = 8,632 OfferPx = 8,660 BidSize = 10 OfferSize = 10
+
+Use of other Messages in Mass Quoting:
+Once the Mass Quote message is submitted to Crypto-RFQ, Crypto-RFQ treats the Quote Entries as separate quotes. Report of Quote Status is queried using the Quote Status Request and responded to with the Quote Status Report. Fills are reported by Crypto-RFQ for each QuoteEntry using the Execution Report.
+Querying for Mass Quote Status:
+Due to the volume of information that can be generated and the short lived nature of quotes, the use of a Quote Status Request for a Mass Quote is not recommended/supported.
+The Mass Quote message format is as follows:
+
+The Mass Quote message can contain quotes for multiple sizes and instruments to allow for mass quoting (e.g. multiple Stablecoins or laddered pricing).
+The two levels of repeating groups can be used for Instruments and sizes.
