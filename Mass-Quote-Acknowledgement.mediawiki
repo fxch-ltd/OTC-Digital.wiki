@@ -9,3 +9,199 @@ The Mass Quote Acknowledgement message format is as follows:
 Mass Quote Acknowledgement is used as the application level response to a Mass Quote message.
 
 
+
+{| class="wikitable"
+!colspan="5"|MassQuoteAcknowledgement
+|-
+! scope="col"; colspan="2"|Tag
+! scope="col"|Name
+! scope="col"|Req'd
+! scope="col"|Decription
+|-
+|colspan="3"|StandardHeader
+|Y
+|MsgType = b
+|-
+|colspan="2"|131
+|Quote​Req​ID
+|
+|Required when acknowledgment is in response to a Quote Request message
+|-
+|colspan="2"|117
+|Quote​ID
+|
+|Required when acknowledgment is in response to a Mass Quote, mass Quote Cancel or mass Quote Status Request message. Maps to: <br />
+- QuoteID(117) of a Mass Quote <br />
+- QuoteMsgID(1166) of Quote Cancel <br />
+- QuoteStatusReqID(649) of Quote Status Request
+|-
+|colspan="2"|297
+|Quote​Status
+|Y
+|Status of the mass quote acknowledgement. <br />
+1 = Cancel for Symbol(s) <br />
+3 = Canceled for Underlying <br />
+4 = Canceled All <br />
+5 = Rejected <br />
+7 = Expired <br />
+9 = Quote Not Found <br />
+16 = Active <br />
+17 = Canceled
+|-
+|colspan="2"|300
+|Quote​Reject​Reason
+|
+|Reason Quote was rejected. <br />
+1 = Unknown Symbol (security) <br />
+5 = Unknown Quote <br />
+8 = Invalid price <br />
+99 = Other
+|-
+|colspan="2"|301
+|Quote​Response​Level
+|
+|Level of Response requested from receiver of quote messages. Is echoed back to the counterparty.<br />
+0 = No Acknowledgement <br />
+1 = Acknowledge only negative or erroneous quotes
+|-
+|colspan="2"|537
+|Quote​Type
+|
+|Type of Quote <br />
+0 = Indicative <br />
+1 = Tradeable
+|-
+|colspan="2"|298
+|Quote​Cancel​Type
+|
+|Identifies the type of quote cancel. <br />
+1 = Cancel for one or more securities <br />
+2 = Cancel for Security Type(s) <br />
+3 = Cancel for underlying security <br />
+4 = Cancel All Quotes <br />
+5 = Cancel quote specified in QuoteID <br />
+6 = Cancel by QuoteType(537)
+|-
+|colspan="2"|1
+|Account
+|
+|Account mnemonic as agreed between Clearing and institution.
+|-
+|colspan="2"|58
+|Text
+|
+|Free format text string
+Can be used to elaborate on the reject reason
+|-
+|colspan="3"|Component block <nowiki><Quot​Set​Ack​Grp></nowiki>
+|
+|
+|-
+|colspan="2"|296
+|No​Quote​Sets
+|
+|The number of sets of quotes in the message
+|-
+|>>
+|302
+|Quote​Set​ID
+|
+|First field in repeating group. Required if NoQuoteSets > 0
+|-
+|>>
+|304
+|Tot​No​Quote​Entries
+|
+|Total number of quotes for the quote set across all messages. Should be the sum of all NoQuoteEntries in each message that has repeating quotes that are part of the same quote set.
+Required if NoQuoteEntries > 0
+|-
+|>>
+|1168
+|Tot​No​Cxld​Quotes
+|
+|Total number of quotes canceled for the quote set across all messages.
+|-
+|>>
+|1169
+|Tot​No​Acc​Quotes
+|
+|Total number of quotes accepted for the quote set across all messages.
+|-
+|>>
+|1170
+|Tot​No​Rej​Quotes
+|
+|Total number of quotes rejected for the quote set across all messages.
+|-
+|colspan="3"|Component block <<nowiki><Quot​Entry​Ack​Grp></nowiki>
+|
+|
+|-
+|>>
+|295
+|No​Quote​Entries
+|
+|The number of quotes for this Symbol (QuoteSet) that follow in this message.
+|-
+|>>
+|299
+|Quote​Entry​ID
+|
+|Uniquely identifies the quote across the complete set of all quotes for a given quote provider.
+First field in repeating group. Required if NoQuoteEntries > 0.
+|-
+|colspan="3"|Component block <Instrument>
+|
+|
+|-
+|>>
+|55
+|Symbol
+|
+|Common, "human understood" representation of the security. SecurityID value can be specified if no symbol exists (e.g. non-exchange traded Collective Investment Vehicles)
+Use "[N/A]" for products which do not have a symbol.
+|-
+|>>
+|167
+|Security​Type
+|
+|It is recommended that CFICode be used instead of SecurityType for non-Fixed Income instruments.
+Required for Fixed Income. Refer to Volume 7 - Fixed Income
+Futures and Options should be specified using the CFICode[461] field instead of SecurityType[167] (Refer to Volume 7 - Recommendations and Guidelines for Futures and Options Markets.) <br />
+CASH = Cash <br />
+FXFWD = FX Forward <br />
+FXSPOT = FX Spot <br />
+FXSWAP = FX Swap <br />
+NONE = No Security Type
+|-
+|>>
+|969
+|Min​Price​Increment
+|
+|Minimum price increment for the instrument. Could also be used to represent tick value.
+|-
+|>>
+|1167
+|Quote​Entry​Status
+|
+|Identifies the status of an individual quote. See also QuoteStatus(297) which is used for single Quotes. <br />
+0 = Accepted <br />
+5 = Rejected <br />
+6 = Removed from Market <br />
+7 = Expired
+|-
+|>>
+|368
+|Quote​Entry​Reject​Reason
+|
+|Reason Quote Entry was rejected. <br />
+1 = Unknown Symbol (security) <br />
+5 = Unknown Quote <br />
+8 = Invalid price <br />
+99 = Other
+|-
+|colspan="3"|Standard​Trailer
+|Y
+|
+|
+|}
