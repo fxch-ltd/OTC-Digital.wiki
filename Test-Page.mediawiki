@@ -50,7 +50,7 @@ NONE = No Security Type
 -----------------
 
 {| class="wikitable"
-!colspan="5"|NewOrderSingle
+!colspan="5"|OrderStatusRequest
 |-
 ! scope="col"; colspan="2"|Tag
 ! scope="col"|Name
@@ -59,122 +59,32 @@ NONE = No Security Type
 |-
 |colspan="3"|StandardHeader
 |Y
-|MsgType = D
+|MsgType = H
+|-
+|colspan="2"|37
+|Order​ID
+|
+|Conditionally required if ClOrdID(11) is not provided. Either OrderID or ClOrdID must be provided.
 |-
 |colspan="2"|11
 |Cl​Ord​ID
-|Y
-|Unique identifier of the order as assigned by institution or by the intermediary (CIV term, not a hub/service bureau) with closest association with the investor.
+|
+|The ClOrdID of the order whose status is being requested. Conditionally required if the OrderID(37) is not provided. Either OrderID or ClOrdID must be provided.
 |-
-|colspan="3"|Component block <nowiki><Parties></nowiki>
+|colspan="2"|526
+|Secondary​Cl​Ord​ID
 |
-|
+|Unique identifier for Order as assigned by the exchange, ECN or system. Uniqueness should be guaranteed within a single trading day (best practice = embedding a date within the OrderID field to assure uniqueness across days).
 |-
-|colspan="2"|453
-|No​Party​IDs
+|colspan="2"|790
+|Ord​Status​Req​ID
 |
-|Repeating group below should contain unique combinations of PartyID, PartyIDSource, and PartyRole
+|Optional, can be used to uniquely identify a specific Order Status Request message. Echoed back on Execution Report if provided.
 |-
-|>>
-|448
-|Party​ID
+|colspan="2"|1
+|Account
 |
-|Used to identify source of PartyID. Required if PartyIDSource is specified. Required if NoPartyIDs > 0.
-|-
-|>>
-|452
-|Party​Role
-|
-|Identifies the type of PartyID (e.g. Executing Broker). Required if NoPartyIDs > 0. <br />
-1 = Executing Firm (formerly FIX 4.2 ExecBroker) <br />
-3 = Client ID (formerly FIX 4.2 ClientID) <br />
-4 = Clearing Firm (formerly FIX 4.2 ClearingFirm) <br />
-16 = Executing System <br />
-21 = Clearing Organization <br />
-22 = Exchange <br />
-28 = Custodian <br />
-35 = Liquidity provider <br />
-49 = Asset Manager <br />
-56 = Acceptable Counterparty <br />
-66 = Market Maker <br />
-67 = Investment Firm <br />
-73 = Execution Venue <br />
-75 = Location ID <br />
-76 = Desk ID <br />
-79 = Prime Broker providing General Trade Services <br />
-83 = Clearing Account <br />
-84 = Acceptable Settling Counterparty
-|-
-|colspan="3"|Component block <Ptys​Sub​Grp>
-|
-|
-|-
-|>>
-|802
-|No​Party​Sub​IDs
-|
-|Number of PartySubID (523)and PartySubIDType (803) entries
-|-
-|>>
-|523
-|Party​Sub​ID
-|
-|Sub-identifier (e.g. Clearing Account for PartyRole (452)=Clearing Firm, Locate ID # for PartyRole=Locate/Lending Firm, etc). Not required when using PartyID (448), PartyIDSource (447), and PartyRole.
-|-
-|>>
-|803
-|Party​Sub​IDType
-|
-|Type of PartySubID (523) value
-4000+ = Reserved and available for bi-laterally agreed upon user defined values <br />
-1 = Firm <br />
-2 = Person <br />
-3 = System <br />
-5 = Full legal name of firm <br />
-13 = Regulatory status (for confirmation purposes) <br />
-28 = Market maker <br />
-29 = Eligible counterparty <br />
-30 = Professional client <br />
-32 = Execution venue <br />
-|-
-|colspan="2"|75
-|Trade​Date
-|Y
-|Indicates date of trade referenced in this message in YYYYMMDD format. Note that Dateline is 5pm New York (all year) local time.
-|-
-|colspan="2"|63
-|Settl​Type
-|
-|For NDFs either SettlType or SettlDate should be specified. <br />
-0 = Regular / FX Spot settlement (T+1 or T+2 depending on currency) <br />
-1 = Cash (TOD / T+0) <br />
-2 = Next Day (TOM / T+1) <br />
-B = Broken date - for FX expressing non-standard tenor, SettlDate (64) must be specified
-|-
-|colspan="2"|64
-|Settl​Date
-|
-|Takes precedence over SettlType value and conditionally required/omitted for specific SettlType values.
-For NDFs either SettlType or SettlDate should be specified.
-|-
-|colspan="2"|544
-|Cash​Margin
-|
-|Identifies whether an order is a margin order or a non-margin order. This is primarily used when sending orders to Japanese exchanges to indicate sell margin or buy to cover. The same tag could be assigned also by buy-side to indicate the intent to sell or buy margin and the sell-side to accept or reject (base on some validation criteria) the margin request.
-|-
-|colspan="2"|18
-|Exec​Inst
-|
-|Can contain multiple instructions, space delimited. If OrdType=P, exactly one of the following values (ExecInst = L, R, M, P, O, T, W, a, d) must be specified. <br />
-G = All or none - AON <br />
-h = External Routing Not Allowed <br />
-j = Single execution requested for block trade <br />
-|-
-|colspan="2"|110
-|Min​Qty
-|
-|Minimum quantity of an order to be executed.
-(Prior to FIX 4.2 this field was of type int)
+|Account mnemonic as agreed between Clearing and institution.
 |-
 |colspan="3"|Component block <Instrument>
 |Y
@@ -208,81 +118,7 @@ NONE = No Security Type
 |Y
 |Side of order (see Volume : "Glossary" for value definitions) <br />
 1 = Buy <br />
-2 = Sell
-|-
-|colspan="2"|60
-|Transact​Time
-|Y
-|Time this order request was initiated/released by the trader, trading system, or intermediary.
-|-
-|colspan="3"|Component block <nowiki><Order​Qty​Data></nowiki>
-|Y
-|
-|-
-|colspan="2"|38
-|Order​Qty
-|Y
-|One of CashOrderQty, OrderQty, or (for CIV only) OrderPercent is required. Note that unless otherwise specified, only one of CashOrderQty, OrderQty, or OrderPercent should be specified.
-|-
-|colspan="2"|40
-|Ord​Type
-|Y
-|Type of Order that generated that fill. <br />
-1 = Market <br />
-2 = Limit <br />
-D = Previously Quoted <br />
-G = Forex Swap
-|-
-|colspan="2"|44
-|Price
-|Y
-|Required for limit OrdTypes. For F/X orders, should be the "all-in" rate (spot rate adjusted for forward points). Can be used to specify a limit price for a pegged order, previously indicated, etc.
-|-
-|colspan="2"|15
-|Currency
-|
-|Identifies currency used for Qty. Absence of this field is interpreted as the default (base or left side of the pair). It is recommended that systems provide this currency value to avoid confusion.
-|-
-|colspan="2"|117
-|Quote​ID
-|
-|Required for Previously Quoted Orders (OrdType=D)
-|-
-|colspan="2"|59
-|Time​In​Force
-|
-|Absence of this field indicates Day order <br />
-3 = Immediate Or Cancel (IOC) <br />
-4 = Fill Or Kill (FOK)
-|-
-|colspan="2"|775
-|Booking​Type
-|
-|Method for booking out this order. Used when notifying a broker that an order to be settled by that broker is to be booked out as an OTC derivative (e.g. CFD or similar). Absence of this field implies regular booking.<br />
-0 = Regular booking (Cash) <br />
-1 = CFD (Contract for difference)
-|-
-|colspan="2"|58
-|Text
-|
-|Free format text string
-Can be used to elaborate on the reject reason
-|-
-|colspan="2"|193
-|Settl​Date2
-|
-|Can be used with OrdType = "Forex - Swap" to specify the "value date" for the future portion of a F/X swap.
-|-
-|colspan="2"|1028
-|Manual​Order​Indicator
-|
-|Indicates if the order was initially received manually (as opposed to electronically)
-|-
-|colspan="2"|1029
-|Cust​Directed​Order
-|
-|Indicates if the customer directed this order to a specific execution venue "Y" or not "N".
-A default of "N" customer did not direct this order should be used in the case where the information is both missing and essential.
+2 = Sell <br />
 |-
 |colspan="3"|Standard​Trailer
 |Y
