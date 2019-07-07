@@ -93,8 +93,8 @@ It is recommended that systems provide this currency value to avoid confusion.
 |
 |}
 
-* Providing a list of securities
-<span id="Security​List​Request"></span>
+* {{anchor|SecurityListRequest}}Providing a list of securities
+
 The Security List message is used by the LP to inform the System or by the System to inform the Users and return a list of securities that matches the criteria specified in the Security List Request. The intent is to inform the other party of the Instruments that will be supported for trading.
 
 {| class="wikitable"
