@@ -50,7 +50,7 @@ NONE = No Security Type
 -----------------
 
 {| class="wikitable"
-!colspan="5"|QuoteStatusReport
+!colspan="5"|ExecutionAcknowledgement
 |-
 ! scope="col"; colspan="2"|Tag
 ! scope="col"|Name
@@ -59,38 +59,31 @@ NONE = No Security Type
 |-
 |colspan="3"|StandardHeader
 |Y
-|MsgType = AI
+|MsgType = BN
 |-
-|colspan="2"|649
-|Quote​Status​Req​ID
-|
-|Unique identifier for Quote Status Request.
+|colspan="2"|37
+|Order​ID
+|Y
+|Unique identifier for Order as assigned by system, ECN. Uniqueness must be guaranteed (best practice = embedding a date within the OrderID field to assure uniqueness across days).
 |-
-|colspan="2"|131
-|Quote​Req​ID
+|colspan="2"|11
+|Cl​Ord​ID
 |
-|Required when quote is in response to a Quote Request message
+|Conditionally required if the Execution Report message contains a ClOrdID.
 |-
-|colspan="2"|117
-|Quote​ID
-|
-|Maps to QuoteID(117) of a single Quote(MsgType=S) or QuoteEntryID(299) of a MassQuote(MsgType=i).
+|colspan="2"|1036
+|Exec​Ack​Status
+|Y
+|Indicates the status of the execution acknowledgement. The "received, not yet processed" is an optional intermediary status that can be used to notify the counterparty that the Execution Report has been received.<br />
+1 = Accepted
 |-
-|colspan="2"|1166
-|Quote​Msg​ID
-|
-|Maps to QuoteComponentID(1166) of a single Quote(MsgType=S) or QuoteID(117) of a MassQuote(MsgType=i).
-|-
-|colspan="2"|537
-|Quote​Type
-|
-|Quote Type <br />
-If not specified, the default is an indicative quote <br />
-0 = Indicative <br />
-1 = Tradeable
+|colspan="2"|17
+|Exec​ID
+|Y
+|The ExecID of the Execution Report being acknowledged.
 |-
 |colspan="3"|Component block <nowiki><Instrument></nowiki>
-|
+|Y
 |
 |-
 |colspan="2"|55
@@ -116,78 +109,38 @@ NONE = No Security Type
 |
 |Minimum price increment for the instrument. Could also be used to represent tick value.
 |-
-|colspan="2"|1
-|Account
-|
-|Account mnemonic as agreed between Clearing and institution.
+|colspan="2"|54
+|Side
+|Y
+|Side of order (see Volume : "Glossary" for value definitions) <br />
+1 = Buy <br />
+2 = Sell
 |-
-|colspan="2"|126
-|Expire​Time
+|colspan="3"|Component block <nowiki><Order​Qty​Data></nowiki>
+|Y
 |
-|Time/Date of expiration (always expressed in UTC (Universal Time Coordinated, also known as "GMT")
-For Quotes - this is the expiration of the quote.
-Expiration time is provided across the quote message dialog to control the length of time of the overall quoting process.
 |-
-|colspan="2"|132
-|Bid​Px
-|
-|If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
+|colspan="2"|38
+|Order​Qty
+|Y
+|One of CashOrderQty, OrderQty, or (for CIV only) OrderPercent is required. Note that unless otherwise specified, only one of CashOrderQty, OrderQty, or OrderPercent should be specified.
 |-
-|colspan="2"|133
-|Offer​Px
-|
-|If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
+|colspan="2"|32
+|Last​Qty
+|Y
+|Conditionally required if specified on the Execution Report
 |-
-|colspan="2"|134
-|Bid​Size
-|
-|Specifies the bid size. If MinBidSize is specified, BidSize is interpreted to contain the maximum bid size.
-|-
-|colspan="2"|135
-|Offer​Size
-|
-|Specified the offer size. If MinOfferSize is specified, OfferSize is interpreted to contain the maximum offer size.
-|-
-|colspan="2"|62
-|Valid​Until​Time
-|
-|Indicates expiration time of Quotes sollicited (always expressed in UTC (Universal Time Coordinated, also known as "GMT")
-|-
-|colspan="2"|60
-|Transact​Time
-|
-|Timestamp when the business transaction represented by the message occurred.
-|-
-|colspan="2"|297
-|Quote​Status
-|
-|Quote Status <br />
-1 = Cancel for Symbol(s) <br />
-3 = Canceled for Underlying <br />
-4 = Canceled All <br />
-5 = Rejected <br />
-7 = Expired <br />
-9 = Quote Not Found <br />
-16 = Active <br />
-17 = Canceled
-|-
-|colspan="2"|300
-|Quote​Reject​Reason
-|
-|Reason Quote was rejected <br />
-1 = Unknown Symbol (security) <br />
-5 = Unknown Quote <br />
-8 = Invalid price <br />
-99 = Other
+|colspan="2"|31
+|Last​Px
+|Y
+|Conditionally Required if specified on the Execution Report
 |-
 |colspan="2"|58
 |Text
 |
-|Free format text string
-Can be used to elaborate on the reject reason
+|Conditionally required if DKReason = "other"
 |-
 |colspan="3"|Standard​Trailer
 |Y
-|
 |
 |}
