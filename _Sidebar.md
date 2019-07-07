@@ -7,4 +7,5 @@
 * Quote
 * Quotte Request Reject
 * Mass Quote
+* Mass Quote Acknowledgement
 #### [Users and Intermediaries (U&I) Gateway](https://github.com/fxch-ltd/OTC-Digital/wiki)
