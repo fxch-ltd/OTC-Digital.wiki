@@ -50,7 +50,7 @@ NONE = No Security Type
 -----------------
 
 {| class="wikitable"
-!colspan="5"|QuoteCancel
+!colspan="5"|QuoteStatusRequest
 |-
 ! scope="col"; colspan="2"|Tag
 ! scope="col"|Name
@@ -59,76 +59,31 @@ NONE = No Security Type
 |-
 |colspan="3"|StandardHeader
 |Y
-|MsgType = Z
+|MsgType = a
 |-
-|colspan="2"|131
-|Quote​Req​ID
+|colspan="2"|649
+|Quote​Status​Req​ID
 |
-|Required when quote is in response to a Quote Request message
+|Unique identifier for Quote Status Request.
 |-
 |colspan="2"|117
 |Quote​ID
 |
-|Conditionally required when QuoteCancelType(298) = 5 (cancel quote specified in QuoteID). Maps to QuoteID(117) of a single Quote(MsgType=S) or QuoteEntryID(299) of a MassQuote(MsgType=i).
-|-
-|colspan="2"|1166
-|Quote​Msg​ID
-|
-|Optionally used to supply a message identifier for a quote cancel.
-|-
-|colspan="2"|298
-|Quote​Cancel​Type
-|Y
-|Identifies the type of Quote Cancel request.<br />
-1 = Cancel for one or more securities <br />
-2 = Cancel for Security Type(s) <br />
-3 = Cancel for underlying security <br />
-4 = Cancel All Quotes <br />
-5 = Cancel quote specified in QuoteID <br />
-6 = Cancel by QuoteType(537)
-|-
-|colspan="2"|537
-|Quote​Type
-|
-|Conditional Required when QuoteCancelType(298)=6[Cancel by QuoteType] <br />
-0 = Indicative <br />
-1 = Tradeable
-|-
-|colspan="2"|301
-|Quote​Response​Level
-|
-|Level of Response requested from receiver of quote messages.<br />
-0 = No Acknowledgement <br />
-1 = Acknowledge only negative or erroneous quotes
-|-
-|colspan="2"|1
-|Account
-|
-|Account mnemonic as agreed between Clearing and institution.
-|-
-|colspan="3"|Component block <nowiki><Quot​Cxl​Entries​Grp></nowiki>
-|
-|
-|-
-|colspan="2"|295
-|No​Quote​Entries
-|
-|The number of securities (instruments) whose quotes are to be canceled
-Not required when cancelling all quotes.
+|Maps to:<br />
+- QuoteID(117) of a single Quote <br />
+- QuoteEntryID(299) of a Mass Quote.
 |-
 |colspan="3"|Component block <nowiki><Instrument></nowiki>
 |
 |
 |-
-|>>
-|55
+|colspan="2"|55
 |Symbol
 |
 |Common, "human understood" representation of the security. SecurityID value can be specified if no symbol exists (e.g. non-exchange traded Collective Investment Vehicles)
 Use "[N/A]" for products which do not have a symbol.
 |-
-|>>
-|167
+|colspan="2"|167
 |Security​Type
 |
 |It is recommended that CFICode be used instead of SecurityType for non-Fixed Income instruments.
@@ -140,11 +95,15 @@ FXSPOT = FX Spot <br />
 FXSWAP = FX Swap <br />
 NONE = No Security Type
 |-
-|>>
-|969
+|colspan="2"|969
 |Min​Price​Increment
 |
 |Minimum price increment for the instrument. Could also be used to represent tick value.
+|-
+|colspan="2"|1
+|Account
+|
+|Account mnemonic as agreed between Clearing and institution.
 |-
 |colspan="3"|Standard​Trailer
 |Y
