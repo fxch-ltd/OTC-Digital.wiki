@@ -5,3 +5,101 @@
 The Don’t Know Trade (DK) message notifies the other side that an electronically received execution report is not recognised. In Crypto-RFQ, this message CANNOT be used to reject executed trades: Orders and Tradeable Quotes are unconditionally tradeable.
 If an Order Execution message (Execution Report with LastQty>0 and OrdStatus=1 or 2) does not match an existing order, this message is used to notify of a potential problem that needs offline resolution.
 The Don’t Know Trade (DK) format is as follows:
+
+
+
+{| class="wikitable"
+!colspan="5"|DontKnowTrade
+|-
+! scope="col"; colspan="2"|Tag
+! scope="col"|Name
+! scope="col"|Req'd
+! scope="col"|Decription
+|-
+|colspan="3"|StandardHeader
+|Y
+|MsgType = Q
+|-
+|colspan="2"|37	OrderID
+|Y
+|
+|Broker Order ID as identified on problem execution
+|-
+|colspan="2"|17
+|ExecID
+|Y
+|Execution ID of problem execution
+|-
+|colspan="2"|127
+|DKReason
+|Y
+|Reason for execution DK. <br />
+A = Unknown Symbol <br />
+B = Wrong Side <br />
+C = Quantity Exceeds Order <br />
+D = No Matching Order <br />
+Z = Other
+|-
+|colspan="3"|Component block <Instrument>
+|Y
+|
+|-
+|colspan="2"|55
+|Symbol
+|
+|Common, "human understood" representation of the security. SecurityID value can be specified if no symbol exists (e.g. non-exchange traded Collective Investment Vehicles)
+Use "[N/A]" for products which do not have a symbol.
+|-
+|colspan="2"|167
+|SecurityType
+|
+|It is recommended that CFICode be used instead of SecurityType for non-Fixed Income instruments.
+Required for Fixed Income. Refer to Volume 7 - Fixed Income
+Futures and Options should be specified using the CFICode[461] field instead of SecurityType[167] (Refer to Volume 7 - Recommendations and Guidelines for Futures and Options Markets.) <br />
+CASH = Cash <br />
+FXFWD = FX Forward <br />
+FXSPOT = FX Spot <br />
+FXSWAP = FX Swap <br />
+NONE = No Security Type
+|-
+|colspan="2"|969
+|MinPriceIncrement
+|
+|Minimum price increment for the instrument. Could also be used to represent tick value.
+|-
+|colspan="2"|54
+|Side
+|Y
+|Side of order (see Volume : "Glossary" for value definitions) <br />
+1 = Buy <br />
+2 = Sell
+|-
+|colspan="2"|Component block <OrderQtyData>
+|Y
+|
+|-
+|colspan="2"|38
+|OrderQty
+|Y
+|One of CashOrderQty, OrderQty, or (for CIV only) OrderPercent is required. Note that unless otherwise specified, only one of CashOrderQty, OrderQty, or OrderPercent should be specified.
+|-
+|colspan="2"|32
+|LastQty
+|
+|Required if specified on the ExecutionRpt
+|-
+|colspan="2"|31
+|LastPx
+|
+|Required if specified on the ExecutionRpt
+|-
+|colspan="2"|58
+|Text
+|
+|Free format text string
+Can be used to elaborate on the reject reason
+|-
+|colspan="3"|Standard​Trailer
+|Y
+|
+|}
