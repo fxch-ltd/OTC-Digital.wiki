@@ -1,0 +1,34 @@
+
+Home Ξ Crypto-RFQ ⛓ Quote driven open source FIX specification
+
+[https://github.com/fxch-ltd/OTC-Digital/wiki/Liquidity-Providers-(LPs)-Gateway The Liquidity Providers (LPs) Gateway]
+[https://github.com/fxch-ltd/OTC-Digital/wiki/General-System-Description General System Description]
+# [https://github.com/fxch-ltd/OTC-Digital/wiki/FIX-Sessions-handling FIX Sessions handling]
+#* Busines Message Reject
+
+# [https://github.com/fxch-ltd/OTC-Digital/wiki/Getting-Instrument-Information Getting Instrument Information]
+#* [https://github.com/fxch-ltd/OTC-Digital/wiki/Getting-Instrument-Information#security​list​request Security List Request]
+#* Security List
+
+# Requesting Quotes
+#* Quote Requests
+#* Quote Request Reject
+
+# Streaming Tradeable Quotes
+#* Mass Quote
+#* Mass Quote Acknowledgement
+
+# Responding to specific RFQs - OTC Style
+#* Quote
+#* Quote Cancel
+#* Quote Status Request
+#* Quote Status Report
+
+# Reporting Executions
+#* Execution Report
+#* Execution Report Acknowledgement
+#* Don't Know Trade
+
+# Orders - Last-look model only
+#* New Order Single
+#* Order Status Request
