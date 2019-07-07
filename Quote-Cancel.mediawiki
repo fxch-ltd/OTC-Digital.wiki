@@ -1,0 +1,26 @@
+====== FIX: The Quote Cancel message is used by an originator of quotes to cancel quotes.
+The Quote Cancel message supports cancellation of:
+    * All quotes
+    * Quotes for a specific symbol or security ID
+    * All quotes for a security type
+    * All quotes for an underlying
+======
+
+
+
+===Quote Cancel===
+The Quote Cancel message is used by the LP wishing to cancel his Quote(s).
+The Quote Cancel message supports cancelation of:
+    * All quotes
+    * Quotes of a certain type (e.g. cancel Indicative Quotes and leave Tradeable Quotes)
+    * Quotes for a specific symbol (e.g. BTC/JPY)
+    * All Quotes for Security Type (e.g. FXSPOT)
+    * Cancel all Quotes containing a specific Underlying (e.g. all BTC/USD Quotes)
+    * Cancel specific Quotes by ID
+
+Canceling a Quote is accomplished by indicating the type of cancelation in the QuoteCancelType field.
+All Cancel messages will be acknowledged by Crypto-RFQ using the QuoteStatusReport message.
+
+====Special usage: Cancel Quote entries of a Mass Quote====
+The LP can ask Crypto-RFQ to cancel all Quotes as previously shown. Mass Quote Acknowledgement will be used in response to the Cancel All Quotes message of a Mass Quote.
+
