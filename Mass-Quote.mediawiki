@@ -40,3 +40,176 @@ The Mass Quote message format is as follows:
 
 The Mass Quote message can contain quotes for multiple sizes and instruments to allow for mass quoting (e.g. multiple Stablecoins or laddered pricing).
 The two levels of repeating groups can be used for Instruments and sizes.
+
+
+
+{| class="wikitable"
+!colspan="5"|MassQuote
+|-
+! scope="col"; colspan="2"|Tag
+! scope="col"|Name
+! scope="col"|Req'd
+! scope="col"|Decription
+|-
+|colspan="3"|StandardHeader
+|Y
+|MsgType = i
+|-
+|colspan="2"|131
+|Quote​Req​ID
+|
+|Required when quote is in response to a Quote Request message
+|-
+|colspan="2"|117
+|Quote​ID
+|Y
+|Unique identifier for quote
+|-
+|colspan="2"|537
+|Quote​Type
+|Y
+|Type of Quote
+Default is Indicative if not specified <br />
+0 = Indicative <br />
+1 = Tradeable
+|-
+|colspan="2"|301
+|Quote​Response​Level
+|
+|Level of Response requested from receiver of quote messages. <br />
+0 = No Acknowledgement <br />
+1 = Acknowledge only negative or erroneous quotes
+|-
+|colspan="2"|1
+|Account
+|
+|Account mnemonic as agreed between Clearing and institution.
+|-
+|colspan="3"|Component block <nowiki><Quot​Set​Grp></nowiki>
+|Y
+|
+|-
+|colspan="2"|296
+|No​Quote​Sets
+|Y
+|The number of sets of quotes in the message
+|-
+|>>
+|302
+|Quote​Set​ID
+|Y
+|Sequential number for the Quote Set. For a given QuoteID - assumed to start at 1.
+Must be the first field in the repeating group.
+|-
+|colspan="3"|Component block <nowiki><Underlying​Instrument></nowiki>
+|
+|
+|-
+|>>
+|311
+|Underlying​Symbol
+|
+|Underlying security's Symbol.
+See Symbol (55) field for description
+|-
+|colspan="3"|Component block <nowiki><Und​Sec​Alt​IDGrp></nowiki>
+|
+|
+|-
+|>>
+|457
+|No​Underlying​Security​Alt​ID
+|
+|Number of UnderlyingSecurityAltID (458) entries.
+|-
+|>>
+|458
+|Underlying​Security​Alt​ID
+|
+|Alternate Security identifier value for this underlying security of UnderlyingSecurityAltIDSource (459) type (e.g. CUSIP, SEDOL, ISIN, etc). Requires UnderlyingSecurityAltIDSource.
+|-
+|>>
+|367
+|Quote​Set​Valid​Until​Time
+|
+|Indicates expiration time of this particular QuoteSet (always expressed in UTC (Universal Time Coordinated, also known as "GMT")
+|-
+|>>
+|304
+|Tot​No​Quote​Entries
+|Y
+|Total number of quotes for the quote set across all messages. Should be the sum of all NoQuoteEntries in each message that has repeating quotes that are part of the same quote set.
+|-
+|colspan="3"|Component block <nowiki><Quot​Entry​Grp></nowiki>
+|Y
+|
+|-
+|>>
+|295
+|No​Quote​Entries
+|Y
+|The number of quotes for this Symbol (instrument) (QuoteSet) that follow in this message.
+|-
+|>>
+|299
+|Quote​Entry​ID
+|Y
+|Uniquely identifies the quote across the complete set of all quotes for a given quote provider.
+|-
+|>>
+|132
+|Bid​Px
+|
+|If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
+|-
+|>>
+|133
+|Offer​Px
+|
+|If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
+|-
+|>>
+|134
+|Bid​Size
+|
+|Quantity of bid
+(Prior to FIX 4.2 this field was of type int)
+|-
+|>>
+|135
+|Offer​Size
+|
+|Quantity of offer
+(Prior to FIX 4.2 this field was of type int)
+|-
+|>>
+|60
+|Transact​Time
+|
+|Timestamp when the business transaction represented by the message occurred.
+|-
+|>>
+|64
+|Settl​Date
+|
+|Can be used with forex quotes to specify a specific "value date"
+|-
+|>>
+|15
+|Currency
+|
+|Can be used to specify the currency of the quoted price.
+|-
+|>>
+|775
+|Booking​Type
+|
+|Method for booking out this order. Used when notifying a broker that an order to be settled by that broker is to be booked out as an OTC derivative (e.g. CFD or similar). <br />
+0 = Regular booking (Cash) <br />
+1 = CFD (Contract for difference)
+|-
+|colspan="3"|Standard​Trailer
+|Y
+|
+|
+|}
