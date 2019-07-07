@@ -1,0 +1,15 @@
+====== FIX: The quote status report message is used:<br />• as the response to a Quote Status Request message <br /> • as a response to a Quote Cancel message <br />• as a response to a Quote Response message in a negotiation dialog (see Volume 7 – PRODUCT: FIXED INCOME and USER GROUP: EXCHANGES AND MARKETS)======
+
+
+Quote Status Report
+The quote status report message is used:
+    • as the response to a Quote Status Request message
+    • as a response to a Quote Cancel message
+Tradeable Quote Model - Reporting Quote Status back to User
+Crypto-RFQ may provide unsolicited quote status back to the quote issuer if the state of a quote changes (e.g. Quote expire) with the exception of trades (fills): trades are always reported using the Execution Report.
+
+Reporting Quote Status back to a Mass Quote Issuer
+Crypto-RFQ reports the status of quotes back to the quote issuer when the state of one of the quotes in a Mass Quote changes (e.g. expire). A Quote Status Report messages is issued for each change in state of a quote entry. The QuoteID of the original Mass Quote message is used as the QuoteID on the Quote Status Report. Crypto-RFQ uses QuoteMsgID to indicate the specific QuoteEntryID of the Mass Quote message referred to in the Quote Status Report.
+Note: Only the Execution Report is used to report fills against a quote.
+
+
