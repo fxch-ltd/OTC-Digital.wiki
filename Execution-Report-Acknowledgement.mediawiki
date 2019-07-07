@@ -1,0 +1,8 @@
+======FIX: The Execution Report Acknowledgement message is an optional message that provides dual functionality to notify a trading partner that an electronically received execution has either been accepted or rejected (DK'd).======
+
+===Execution Report Acknowledgement===
+The Execution Report Acknowledgement message is required from LP when receiving a fill or partial fill from Crypto-RFQ on a Quote, to notify Crypto-RFQ that he received his execution report.
+Failure to acknowledge an execution report on a quote within a reasonable time (e.g. 5 sec.) will disable all quotes from that LP and prevent the LP from posting other quotes. An offline contingency procedure from Crypto-RFQ support will ascertain that the LP has acknowledges all his fills before restarting normal operations.
+Execution Report Acknowledgement format is as follows
+
+The Execution Report Acknowledgement message is required to notify the system, ECN that an electronically received execution has either been accepted.
