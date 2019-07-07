@@ -13,3 +13,146 @@ Crypto-RFQ reports the status of quotes back to the quote issuer when the state 
 Note: Only the Execution Report is used to report fills against a quote.
 
 
+
+{| class="wikitable"
+!colspan="5"|QuoteStatusReport
+|-
+! scope="col"; colspan="2"|Tag
+! scope="col"|Name
+! scope="col"|Req'd
+! scope="col"|Decription
+|-
+|colspan="3"|StandardHeader
+|Y
+|MsgType = AI
+|-
+|colspan="2"|649
+|Quote​Status​Req​ID
+|
+|Unique identifier for Quote Status Request.
+|-
+|colspan="2"|131
+|Quote​Req​ID
+|
+|Required when quote is in response to a Quote Request message
+|-
+|colspan="2"|117
+|Quote​ID
+|
+|Maps to QuoteID(117) of a single Quote(MsgType=S) or QuoteEntryID(299) of a MassQuote(MsgType=i).
+|-
+|colspan="2"|1166
+|Quote​Msg​ID
+|
+|Maps to QuoteComponentID(1166) of a single Quote(MsgType=S) or QuoteID(117) of a MassQuote(MsgType=i).
+|-
+|colspan="2"|537
+|Quote​Type
+|
+|Quote Type <br />
+If not specified, the default is an indicative quote <br />
+0 = Indicative <br />
+1 = Tradeable
+|-
+|colspan="3"|Component block <nowiki><Instrument></nowiki>
+|
+|
+|-
+|colspan="2"|55
+|Symbol
+|
+|Common, "human understood" representation of the security. SecurityID value can be specified if no symbol exists (e.g. non-exchange traded Collective Investment Vehicles)
+Use "[N/A]" for products which do not have a symbol.
+|-
+|colspan="2"|167
+|Security​Type
+|
+|It is recommended that CFICode be used instead of SecurityType for non-Fixed Income instruments.
+Required for Fixed Income. Refer to Volume 7 - Fixed Income
+Futures and Options should be specified using the CFICode[461] field instead of SecurityType[167] (Refer to Volume 7 - Recommendations and Guidelines for Futures and Options Markets.) <br />
+CASH = Cash <br />
+FXFWD = FX Forward <br />
+FXSPOT = FX Spot <br />
+FXSWAP = FX Swap <br />
+NONE = No Security Type
+|-
+|colspan="2"|969
+|Min​Price​Increment
+|
+|Minimum price increment for the instrument. Could also be used to represent tick value.
+|-
+|colspan="2"|1
+|Account
+|
+|Account mnemonic as agreed between Clearing and institution.
+|-
+|colspan="2"|126
+|Expire​Time
+|
+|Time/Date of expiration (always expressed in UTC (Universal Time Coordinated, also known as "GMT")
+For Quotes - this is the expiration of the quote.
+Expiration time is provided across the quote message dialog to control the length of time of the overall quoting process.
+|-
+|colspan="2"|132
+|Bid​Px
+|
+|If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
+|-
+|colspan="2"|133
+|Offer​Px
+|
+|If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
+|-
+|colspan="2"|134
+|Bid​Size
+|
+|Specifies the bid size. If MinBidSize is specified, BidSize is interpreted to contain the maximum bid size.
+|-
+|colspan="2"|135
+|Offer​Size
+|
+|Specified the offer size. If MinOfferSize is specified, OfferSize is interpreted to contain the maximum offer size.
+|-
+|colspan="2"|62
+|Valid​Until​Time
+|
+|Indicates expiration time of Quotes sollicited (always expressed in UTC (Universal Time Coordinated, also known as "GMT")
+|-
+|colspan="2"|60
+|Transact​Time
+|
+|Timestamp when the business transaction represented by the message occurred.
+|-
+|colspan="2"|297
+|Quote​Status
+|
+|Quote Status <br />
+1 = Cancel for Symbol(s) <br />
+3 = Canceled for Underlying <br />
+4 = Canceled All <br />
+5 = Rejected <br />
+7 = Expired <br />
+9 = Quote Not Found <br />
+16 = Active <br />
+17 = Canceled
+|-
+|colspan="2"|300
+|Quote​Reject​Reason
+|
+|Reason Quote was rejected <br />
+1 = Unknown Symbol (security) <br />
+5 = Unknown Quote <br />
+8 = Invalid price <br />
+99 = Other
+|-
+|colspan="2"|58
+|Text
+|
+|Free format text string
+Can be used to elaborate on the reject reason
+|-
+|colspan="3"|Standard​Trailer
+|Y
+|
+|
+|}
