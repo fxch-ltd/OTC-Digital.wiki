@@ -1,4 +1,4 @@
-# Crypto-RFQ | Open FIX specification for Quote-driven Market
+# Home Ξ Crypto-RFQ ⛓ Quote driven open source FIX specification
 
 ## Introduction
 
