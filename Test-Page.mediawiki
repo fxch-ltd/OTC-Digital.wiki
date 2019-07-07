@@ -130,7 +130,7 @@ B = Broken date - for FX expressing non-standard tenor, SettlDate (64) must be s
 |Takes precedence over SettlType value and conditionally required/omitted for specific SettleType values.
 Required for NDFs to specify the "value date".
 |-
-|colspan="3"|Component block <Instrument>
+|colspan="3"|Component block <nowiki><Instrument></nowiki>
 |Y
 |
 |-
@@ -246,7 +246,7 @@ Conditionally required otherwise.
 |Y
 |Time the transaction represented by this ExecutionReport occurred
 |-
-|colspan="3"|Component block <Commission​Data>
+|colspan="3"|Component block <nowiki><Commission​Data></nowiki>
 |
 |
 |-
