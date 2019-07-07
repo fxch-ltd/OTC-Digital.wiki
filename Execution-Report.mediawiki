@@ -9,3 +9,13 @@ The execution report message is used for:
 
 Each execution report contains two fields which are used to communicate both the current state of the order (OrdStatus) and the purpose of this specific message (ExecType).
 The OrdStatus is used to convey the current state of the order. If an order simultaneously exists in more than one state, the value with highest precedence is the value that is reported in the OrdStatus field.  The order statuses are as follows (in highest to lowest precedence): 
+
+
+
+
+
+Note: In FIX, the OrderQty, CumQty, LeavesQty, and AvgPx fields are calculated to reflect the cumulative result of all versions of an order, this rule does not apply for Quotes.
+Communication of information about a new fill is via the Execution report with ExecType = F (Trade - partial fill or fill).
+The field ClOrdID is the identification number that the User has passed to the Trading System. The OrderID field is populated with a Trading System generated order identification number.
+
+Executions on “Tradeable Quotes” are made by the Trading System and communicated to the LP via an Execution Report. The message format is as follows:
