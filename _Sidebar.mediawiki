@@ -1,5 +1,5 @@
 
-[https://github.com/fxch-ltd/OTC-Digital/wiki Home ⛓ Crypto-RFQ Ξ Quote driven open source FIX specification]
+[https://github.com/fxch-ltd/OTC-Digital/wiki ⛓ Crypto-RFQ Ξ Quote driven open source FIX specification]
 
 [https://github.com/fxch-ltd/OTC-Digital/wiki/General-System-Description General System Description]<br />
 [https://github.com/fxch-ltd/OTC-Digital/wiki/Liquidity-Providers-(LPs)-Gateway The Liquidity Providers (LPs) Gateway]
