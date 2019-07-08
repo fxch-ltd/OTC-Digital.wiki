@@ -8,7 +8,7 @@
 #* Busines Message Reject
 
 # [https://github.com/fxch-ltd/OTC-Digital/wiki/Getting-Instrument-Information Getting Instrument Information]
-#* [https://github.com/fxch-ltd/OTC-Digital/wiki/Getting-Instrument-Information#security​list​request Security List Request]
+#* Security List Request
 #* Security List
 
 # Requesting Quotes
