@@ -1,4 +1,4 @@
-# Home Ξ Crypto-RFQ ⛓ Quote driven open source FIX specification
+# ⛓ Crypto-RFQ Ξ Quote driven open source FIX specification
 
 ## Introduction
 
