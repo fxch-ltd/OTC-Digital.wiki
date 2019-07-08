@@ -28,7 +28,7 @@ QuoteCancel | → |
 In this model, while ongoing long-lived Quotation are streamed in small quantities, a User may be interested to trade larger amounts (e.g. OTC Institutional business). A specific short-lived QuoteRequest will be forwarded to the LP in order to get prices that will be exclusively displayed to the requesting User.
 The specific attributes of this type of Quotes are:
 - QuoteType is "Indicative" (last look is afforded to the LP)
-- Quotes are "Private" (only shown to ONE Users)
+- Quotes are "Private" (only shown to ONE User)
  
 
 Message scenarios for this model:
