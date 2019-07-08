@@ -15,8 +15,8 @@
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Requesting-Quotes Quote Requests]
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Quote-Request-Reject Quote Request Reject]
 
-# Streaming Tradeable Quotes
-#* Mass Quote
+# [https://github.com/fxch-ltd/OTC-Digital/wiki/Mass-Quote Streaming Tradeable Quotes]
+#* [https://github.com/fxch-ltd/OTC-Digital/wiki/Mass-Quote Mass Quote]
 #* Mass Quote Acknowledgement
 
 # Responding to specific RFQs - OTC Style
