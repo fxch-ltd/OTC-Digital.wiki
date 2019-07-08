@@ -11,8 +11,8 @@
 #* Security List Request
 #* Security List
 
-# Requesting Quotes
-#* Quote Requests
+# [https://github.com/fxch-ltd/OTC-Digital/wiki/Requesting-Quotes Requesting Quotes]
+#* [https://github.com/fxch-ltd/OTC-Digital/wiki/Requesting-Quotes Quote Requests]
 #* Quote Request Reject
 
 # Streaming Tradeable Quotes
