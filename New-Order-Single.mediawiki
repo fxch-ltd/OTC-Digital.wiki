@@ -3,11 +3,17 @@
 
 ====New Order – Single====
 
-	Crypto-RFQ -> LP===
+{|
+|System
+|=>
+|LP
+|(for Indicative Quotes)
+|}
+
 The new order message type is used to electronically submit orders to LPs for “Last-look” execution. Orders can be submitted with special instructions. Execution instructions contain explicit directions as to how the order can be executed (see ExecInst field).
+
 The format for the new order message is as follows:
 
-The new order message type is used by exchange, ECN or system to transmit an Order to a Last-look LP.
 
 {| class="wikitable"
 !colspan="5"|NewOrderSingle
