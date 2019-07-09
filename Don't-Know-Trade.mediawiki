@@ -2,12 +2,24 @@
 
 
 ====Don’t Know Trade (DK)====
-: LP  System and System  LP===
-The Don’t Know Trade (DK) message notifies the other side that an electronically received execution report is not recognised. In Crypto-RFQ, this message CANNOT be used to reject executed trades: Orders and Tradeable Quotes are unconditionally tradeable.
+{|
+|LP
+|=>
+|System
+|(for Tradeable Quotes)
+|-
+|System
+|=>
+|LP
+|(for Indicative Quotes)
+|}
+
+The Don’t Know Trade (DK) message notifies the other side that an electronically received execution report is not recognised. <br /> In Crypto-RFQ, this message CANNOT be used to reject executed trades: Orders and Tradeable Quotes are unconditionally tradeable.
+
 If an Order Execution message (Execution Report with LastQty>0 and OrdStatus=1 or 2) does not match an existing order, this message is used to notify of a potential problem that needs offline resolution.
 The Don’t Know Trade (DK) format is as follows:
 
-
+The Don’t Know Trade (DK) format is as follows:
 
 {| class="wikitable"
 !colspan="5"|DontKnowTrade
