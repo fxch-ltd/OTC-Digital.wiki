@@ -19,8 +19,8 @@
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Mass-Quote Mass Quote]
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Mass-Quote-Acknowledgement Mass Quote Acknowledgement]
 
-# Responding to specific RFQs - OTC Style
-#* Quote
+# [https://github.com/fxch-ltd/OTC-Digital/wiki/Requesting-Quotes Responding to specific RFQs - OTC Style]
+#* [https://github.com/fxch-ltd/OTC-Digital/wiki/Requesting-Quotes Quote]
 #* Quote Cancel
 #* Quote Status Request
 #* Quote Status Report
