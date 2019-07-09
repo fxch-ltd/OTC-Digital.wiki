@@ -23,7 +23,7 @@
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Requesting-Quotes Quote]
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Quote-Cancel Quote Cancel]
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Quote-Status-Request Quote Status Request]
-#* Quote Status Report
+#* [https://github.com/fxch-ltd/OTC-Digital/wiki/Quote-Status-Report Quote Status Report]
 
 # Reporting Executions
 #* Execution Report
