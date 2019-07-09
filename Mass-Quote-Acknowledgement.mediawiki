@@ -6,7 +6,6 @@ Mass Quote Acknowledgement is used in response to a Mass Quote message. The Mass
 Users can set the level of response to a Mass Quote message using the QuoteResponseLevel[301] field.
 The Mass Quote Acknowledgement message format is as follows:
 
-Mass Quote Acknowledgement is used as the application level response to a Mass Quote message.
 
 
 
