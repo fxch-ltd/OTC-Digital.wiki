@@ -27,7 +27,7 @@
 
 # Reporting Executions
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Execution-Report Execution Report]
-#* Execution Report Acknowledgement
+#* [https://github.com/fxch-ltd/OTC-Digital/wiki/Execution-Report-Acknowledgement Execution Report Acknowledgement]
 #* Don't Know Trade
 
 # Orders - Last-look model only
