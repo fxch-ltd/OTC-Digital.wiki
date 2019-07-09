@@ -23,19 +23,22 @@ In this case, Quote Sets and Quote Entries would look like this: <br /> <br />
 
 
 In theory, additional Quote Sets could be used to quote BTC/USD, BTC/EUR etc. but the complexity and the likelihood of non simultaneous price changes makes it uneconomical. A notable exception is the extension of Quotes for Stablecoin versions of the same currency pair.
+
 The usage of UnderlyingInstrument and UndSecAltIDGrp allows to quote identical prices for e.g. BTC/USD, BTC/USDC and BTC/TUSD, while a second QuoteSetID could show different prices for BTC/USDT.  <br />Quote Sets and Quote Entries would look like this: <br /> <br />
 
 :QuoteID=352
 ::QuoteSetID=1 ; UnderlyingSymbol=BTC/USD ; UndSecAltID=BTC/USDC, BTC/TUSD
-:::QuoteEntryID=1 ; BidPx=8,540 ; OfferPx=8,542 ; BidSize=1 ; OfferSize=1 <br /> QuoteEntryID=2 ; BidPx=8,537 ; OfferPx=8,548 ; BidSize=5 ; OfferSize=5 ,br /> QuoteEntryID=3 ; BidPx=8,530 ; OfferPx=8,558 ; BidSize=10 ; OfferSize=10
+:::QuoteEntryID=1 ; BidPx=8,540 ; OfferPx=8,542 ; BidSize=1 ; OfferSize=1 <br /> QuoteEntryID=2 ; BidPx=8,537 ; OfferPx=8,548 ; BidSize=5 ; OfferSize=5 <br /> QuoteEntryID=3 ; BidPx=8,530 ; OfferPx=8,558 ; BidSize=10 ; OfferSize=10
 ::QuoteSetID=2 ; UnderlyingSymbol=BTC/USDT
 :::QuoteEntryID=4 ; BidPx=8,642 ; OfferPx=8,644 ; BidSize=1 ; OfferSize=1 <br /> QuoteEntryID=5 ; BidPx=8,639 ; OfferPx=8,650 ; BidSize=5 ; OfferSize=5 <br /> QuoteEntryID=6 ; BidPx=8,632 ; OfferPx=8,660 ; BidSize=10 ; OfferSize=10
 
-====Use of other Messages in Mass Quoting:====
+====Referring to individual Quotes in Mass Quoting:====
 Once the Mass Quote message is submitted to Crypto-RFQ, Crypto-RFQ treats the Quote Entries as separate quotes. Report of Quote Status is queried using the Quote Status Request and responded to with the Quote Status Report. Fills are reported by Crypto-RFQ for each QuoteEntry using the Execution Report.
 
 ====Querying for Mass Quote Status:====
 Due to the volume of information that can be generated and the short lived nature of quotes, the use of a Quote Status Request for a Mass Quote is not recommended/supported.
+
+
 The Mass Quote message format is as follows:
 
 
