@@ -30,6 +30,6 @@
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Execution-Report-Acknowledgement Execution Report Acknowledgement]
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Don't-Know-Trade Don't Know Trade]
 
-# Orders - Last-look model only
-#* New Order Single
+# [https://github.com/fxch-ltd/OTC-Digital/wiki/New-Order-Single Orders - Last-look model only]
+#* [https://github.com/fxch-ltd/OTC-Digital/wiki/New-Order-Single New Order Single]
 #* Order Status Request
