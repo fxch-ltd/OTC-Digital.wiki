@@ -1,30 +1,23 @@
-====== FIX: The Quote Cancel message is used by an originator of quotes to cancel quotes.
-The Quote Cancel message supports cancellation of:
-    * All quotes
-    * Quotes for a specific symbol or security ID
-    * All quotes for a security type
-    * All quotes for an underlying
-======
+====== FIX: The Quote Cancel message is used by an originator of quotes to cancel quotes. <br /> The Quote Cancel message supports cancellation of: <br /> * All quotes <br /> * Quotes for a specific symbol or security ID <br /> * All quotes for a security type <br /> * All quotes for an underlying ======
 
 
 
 ===Quote Cancel===
-The Quote Cancel message is used by the LP wishing to cancel his Quote(s).
-The Quote Cancel message supports cancelation of:
-    * All quotes
-    * Quotes of a certain type (e.g. cancel Indicative Quotes and leave Tradeable Quotes)
-    * Quotes for a specific symbol (e.g. BTC/JPY)
-    * All Quotes for Security Type (e.g. FXSPOT)
-    * Cancel all Quotes containing a specific Underlying (e.g. all BTC/USD Quotes)
-    * Cancel specific Quotes by ID
+The Quote Cancel message is used when an LP wishes to cancel his Quote(s). Crypto-RFQ supports the cancellation of:
+* All quotes
+* Quotes of a certain type (e.g. cancel Tradeable Quotes and leave Indicative ones)
+* Quotes for a specific symbol (e.g. BTC/JPY)
+* All Quotes for a Security Type (e.g. FXSPOT)
+* Cancel all Quotes containing a specific Underlying (e.g. all BTC Quotes)
+* Cancel specific Quotes by ID
 
-Canceling a Quote is accomplished by indicating the type of cancelation in the QuoteCancelType field.
+Cancelling a Quote is accomplished by indicating the type of cancellation in the QuoteCancelType field.
 All Cancel messages will be acknowledged by Crypto-RFQ using the QuoteStatusReport message.
 
-====Special usage: Cancel Quote entries of a Mass Quote====
-The LP can ask Crypto-RFQ to cancel all Quotes as previously shown. Mass Quote Acknowledgement will be used in response to the Cancel All Quotes message of a Mass Quote.
+====Special usage: Cancel All Quote entries of a Mass Quote====
+The LP can ask Crypto-RFQ to cancel all Quotes previously shown. Mass Quote Acknowledgement will be used in response to the Cancel All Quotes message of a Mass Quote.
 
-
+The Quote Cancel message format is as follows:
 
 {| class="wikitable"
 !colspan="5"|QuoteCancel
