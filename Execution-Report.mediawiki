@@ -1,26 +1,35 @@
 ======FIX: The execution report message is used to: <br /> 1. confirm the receipt of an order <br /> 2. confirm changes to an existing order (i.e. accept cancel and replace requests) <br /> 3. relay order status information <br /> 4. relay fill information on working orders <br /> 5. relay fill information on tradeable or restricted tradeable quotes <br /> 6. reject orders <br /> 7. report post-trade fees calculations associated with a trade=======
 
 
-Execution Report: System  LP (for Tradeable Quotes), LP  System (for Indicative Quotes)
-The execution report message is used for:
-    • LP to relay an Order status information in response to a request
-    • LP to immediately relay fill or reject information on received Orders 
-    • System to notify LP of an execution on a tradeable quote
+====Execution Report====
+{|
+|System
+|=>
+|LP
+|(for Tradeable Quotes)
+|-
+|LP
+|=>
+|System
+|(for Indicative Quotes)
+|}
 
-Each execution report contains two fields which are used to communicate both the current state of the order (OrdStatus) and the purpose of this specific message (ExecType).
-The OrdStatus is used to convey the current state of the order. If an order simultaneously exists in more than one state, the value with highest precedence is the value that is reported in the OrdStatus field.  The order statuses are as follows (in highest to lowest precedence): 
+In Crypto-RFQ the execution report message is used for:
+* System to notify LP of an execution on a tradeable quote
+* LP to immediately relay fill (partial fill) or reject on received Orders
+* LP to relay an Order status information in response to a request
 
+Each execution report contains two fields which are used to communicate both the current state of the order (OrdStatus) and the purpose of this specific message (ExecType). <br />
+The OrdStatus is used to convey the current state of the order. If an order simultaneously exists in more than one state, the value with highest precedence is the value that is reported in the OrdStatus field.  The order statuses are as follows (in highest to lowest precedence):
+=====7. Filled; 4. Canceled or Expired; 3. Partially Filled; 2. Rejected=====
 
-
-
-
-Note: In FIX, the OrderQty, CumQty, LeavesQty, and AvgPx fields are calculated to reflect the cumulative result of all versions of an order, this rule does not apply for Quotes.
+<u>Note:</u> In FIX, the OrderQty, CumQty, LeavesQty, and AvgPx fields are calculated to reflect the cumulative result of all versions of an order, this rule does not apply for Quotes.
 Communication of information about a new fill is via the Execution report with ExecType = F (Trade - partial fill or fill).
-The field ClOrdID is the identification number that the User has passed to the Trading System. The OrderID field is populated with a Trading System generated order identification number.
 
-Executions on “Tradeable Quotes” are made by the Trading System and communicated to the LP via an Execution Report. The message format is as follows:
+The field ClOrdID is the identification number that the User has passed to the Trading System. The OrderID field is populated with a Trading System generated order identification number.<br />
+Executions on “Tradeable Quotes” are made by the Trading System and communicated to the LP via an Execution Report.
 
-
+The execution report message format is as follows:
 
 {| class="wikitable"
 !colspan="5"|ExecutionReport
