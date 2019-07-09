@@ -1,16 +1,15 @@
 ====== FIX: The quote status request message is used for the following purposes in markets that employ tradeable or restricted tradeable quotes:<br /> • For the issuer of a quote in a market to query the status of that quote (using the QuoteID to specify the target quote).<br /> • To subscribe and unsubscribe for Quote Status Report messages for one or more securities. ======
 
 
-Quote Status Request
+===Quote Status Request===
 The quote status request message is used for LP to query the status of his Quote (using QuoteID to specify the target quote).
 
-Tradeable Quote Model - Querying for Quote Status
-Market participants may need to query the status of their current quotes. To support system or session recovery – the Quote Status Request can be used to query the current state of quotes.
+Tradeable Quote Model - Querying for Quote Status <br />
+Market participants may need to query the status of their quotes, to support system or session recovery – the Quote Status Request can be used to query the current state of quotes.
 
-The quote status request message is used for the following purposes in markets that employ tradeable or restricted tradeable quotes:
-- For the issuer of a quote after a QuoteCancel for example to query the status of that quote (using the QuoteID).
+The quote status request message can also be used by the issuer of a quote after a QuoteCancel for example to query the status of that quote (using the QuoteID).
 
-
+The format of the quote status request message is:
 
 {| class="wikitable"
 !colspan="5"|QuoteStatusRequest
