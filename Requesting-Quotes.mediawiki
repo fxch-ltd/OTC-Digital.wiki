@@ -9,7 +9,9 @@ The quotation messages fall into two sub-categories – those used for quoting s
 
 ===Quote Request===
 The quote request message is used by the Trading System for initiating a stream of unconditionally tradeable Quotes (typically without ExpireTime i.e. all day+) or for getting a short-lived Indicative market in a size larger than the continuous stream. This message is commonly referred to as a Request For Quote or Request For Stream (RFQ/RFS).
-Note: typically a Tradeable Quote Stream would be initiated at the start of a session for all Instruments available and in various sizes if the LP supports laddered quotes. In addition – and without interrupting the existing streams – single specific sized Private Indicative Quotes would be requested to accommodate OTC trades on short-lived requests.
+
+<u>Note:</u> typically a Tradeable Quote Stream would be initiated at the start of a session for all Instruments available and in various sizes if the LP supports laddered quotes. In addition – and without interrupting the existing streams – single specific sized Private Indicative Quotes would be requested to accommodate OTC trades on short-lived requests.
+
 A Quote Request message can be used to request Quotes on a single or multiple Instruments. The initial Quote Request message will generally contain all supported securities.
 Quotes must be requested for a specific quantity (side is optional).  If OrderQty and Side are absent, a market-style quote (bid/size   X   offer/size) will be returned at the discretion of the LP.
 System will indicate the time validity desired for the Quotes, but maximum validity for Indicative RFQs will be 3 minutes. Indicative RFQ’s are automatically cancelled passed that Validity, or when/if traded or “passed”.
