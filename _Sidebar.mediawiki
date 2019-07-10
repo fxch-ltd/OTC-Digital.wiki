@@ -27,7 +27,7 @@
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Quote-Status-Report Quote Status Report]
 
 # [https://github.com/fxch-ltd/OTC-Digital/wiki/Reporting-Executions Reporting Executions]
-#* [https://github.com/fxch-ltd/OTC-Digital/wiki/Execution-Report Execution Report]
+#* [https://github.com/fxch-ltd/OTC-Digital/wiki/Reporting-Executions#execution-report Execution Report]
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Execution-Report-Acknowledgement Execution Report Acknowledgement]
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Don't-Know-Trade Don't Know Trade]
 
