@@ -4,7 +4,7 @@
 [https://github.com/fxch-ltd/OTC-Digital/wiki/General-System-Description General System Description]<br />
 [https://github.com/fxch-ltd/OTC-Digital/wiki/Liquidity-Providers-(LPs)-Gateway The Liquidity Providers (LPs) Gateway]
 
-# [https://github.com/fxch-ltd/OTC-Digital/wiki/FIX-Sessions-handling FIX Sessions handling]
+# [https://github.com/fxch-ltd/OTC-Digital/wiki/General-FIX-Sessions-handling General FIX Sessions handling]
 #* [[FIX-Sessions-handling#Business-Message-Reject|Business Message Reject]]
 
 # [https://github.com/fxch-ltd/OTC-Digital/wiki/Getting-Instrument-Information Getting Instrument Information]
