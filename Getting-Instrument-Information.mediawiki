@@ -1,6 +1,6 @@
-====== Common to both the Quotation and Execution gateways are the Securities information messages, and a Business-related message. ======
+__NOTOC__
 
-==== Requesting a list of tradeable "securities"====
+=== Requesting a list of tradeable "securities"===
 
 Message flow
 
@@ -19,13 +19,12 @@ Message flow
 |-
 |}
 
+======FIX: The Security List Request message is used to return a list of securities from the counterparty that match criteria provided on the request======
 ====Security List Request====
 The SecurityListRequest message is used by the Crypto-RFQ system to ask an LP for a list of securities that he supports and is able to quote.<br />
+Subscription for security list will always be a snapshot, specified in the SubscriptionRequestType[263]=0 field on the message.
 
- Subscription for security list will always be a snapshot, specified
- in the SubscriptionRequestType[263]=0 field on the message.
-
-SecurityListRequestType[559] field can be used to specify a filter criteria for the request. Valid values are: <br /> 
+SecurityListRequestType[559] field can be used to specify a filter criteria for the request. Valid values are:
 : 1 = SecurityType <s>and/or CFICode</s>  <br /> 4 = All Securities
 
  The Currency(15) field can be used to request a list of all Securities
@@ -91,7 +90,7 @@ It is recommended that systems provide this currency value to avoid confusion.
 |
 |}
 
-* <div id="securitylistrequest" />Providing a list of securities</div>
+==== Security List====
 
 The Security List message is used by the LP to inform the System or by the System to inform the Users and return a list of securities that matches the criteria specified in the Security List Request. The intent is to inform the other party of the Instruments that will be supported for trading.
 
