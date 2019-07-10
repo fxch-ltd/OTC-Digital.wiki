@@ -147,7 +147,7 @@ The Security List message is used by the LP to inform the System or by the Syste
 |
 |Identifies the market which lists and trades the instrument.
 |-
-|colspan="3"|Component block <br>< Sec​List​Grp >
+|colspan="3"|Component block <br><nowiki><Sec​List​Grp></nowiki>
 |
 |
 |-
@@ -156,7 +156,7 @@ The Security List message is used by the LP to inform the System or by the Syste
 |
 |Specifies the number of repeating symbols (instruments) specified
 |-
-|colspan="3"|Component block <br>< Instrument >
+|colspan="3"|Component block <br><nowiki><Instrument></nowiki>
 |
 |
 |-
