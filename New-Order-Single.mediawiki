@@ -32,7 +32,7 @@ The format for the new order message is as follows:
 |Y
 |Unique identifier of the order as assigned by institution or by the intermediary (CIV term, not a hub/service bureau) with closest association with the investor.
 |-
-|colspan="3"|Component block <nowiki><Parties></nowiki>
+|colspan="3"|Component block <br><nowiki><Parties></nowiki>
 |
 |
 |-
@@ -71,7 +71,7 @@ The format for the new order message is as follows:
 83 = Clearing Account <br />
 84 = Acceptable Settling Counterparty
 |-
-|colspan="3"|Component block <Ptys​Sub​Grp>
+|colspan="3"|Component block <br><nowiki><Ptys​Sub​Grp></nowiki>
 |
 |
 |-
@@ -142,7 +142,7 @@ j = Single execution requested for block trade <br />
 |Minimum quantity of an order to be executed.
 (Prior to FIX 4.2 this field was of type int)
 |-
-|colspan="3"|Component block <Instrument>
+|colspan="3"|Component block <br><nowiki><Instrument></nowiki>
 |Y
 |
 |-
@@ -181,7 +181,7 @@ NONE = No Security Type
 |Y
 |Time this order request was initiated/released by the trader, trading system, or intermediary.
 |-
-|colspan="3"|Component block <nowiki><Order​Qty​Data></nowiki>
+|colspan="3"|Component block <br><nowiki><Order​Qty​Data></nowiki>
 |Y
 |
 |-
