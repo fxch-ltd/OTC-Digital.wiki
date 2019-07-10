@@ -14,6 +14,16 @@ One can use an XML Data Dictionary as a validator file with a QuickFIX implement
 
 
 ==== Business Message Reject====
+{|
+|System
+|=>
+|LP
+|-
+|LP
+|=>
+|System
+|}
+
 
 The BusinessMessageReject message can reject an application-level message which fulfils session-level rules and cannot be rejected via any other means. If the message fails a session-level rule (e.g. body length is incorrect etc.), a session-level Reject message will be issued by Crypto-RFQ.
 
