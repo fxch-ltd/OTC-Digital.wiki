@@ -1,16 +1,22 @@
 ====== FIX: The Quote message is used as the response to a Quote Request or a Quote Response message in both indicative, tradeable, and restricted tradeable quoting markets. ======
 
-==Quote==
+===Quote===
 With Crypto-RFQ, the Quote message can be send either unsolicited or as the response to a Quote Request, and can be in both indicative or tradeable form.<br />
 The LP interested to make a market sends quotes into Crypto-RFQ either public (good for all Users) or Private (only one User).
-Quote messages always contain information for a single product.
-The value specified in the TransactTime fields allows the Crypto-RFQ System to determine if a Quote is potentially "stale" (e.g. in the event that there have been communication problems). Quote received with a TransactTime value older than 200ms will be rejected and cause all existing Quotes of the sending User to be cancelled by the Trading System to avoid latency arbitrage. A different latency tolerance value can be mutually agreed between Crypto-RFQ and each LP.
+
+ Quote messages always contain information for a single product.
+
+The value specified in the TransactTime fields allows the Crypto-RFQ System to determine if a Quote is potentially "stale" (e.g. in the event that there have been communication problems). Quote received with a TransactTime value older than 200ms will be rejected and cause all existing Quotes of the sending User to be cancelled by the Trading System to avoid latency arbitrage. <br />
+A different latency tolerance value can be mutually agreed between Crypto-RFQ and each LP.
+
 A Quote can be canceled using the Quote Cancel message or by sending a Quote message with Bid or Offer price and size set to zero (BidPx, OfferPx   or   BidSize, OfferSize).
 
 ====Tradeable Quote Model====
-In Crypto-RFQ, a tradeable Quote can be directly traded against Orders. When an Order matches the market created by a Tradeable Quote – a trade is executed. Trades are reported to both parties with an Execution Report.
-Quotes are not required to be two sided, but must comply with Crypto-RFQ minimum quantity requirements set in the Quote Request.
+In Crypto-RFQ, a tradeable Quote can be directly traded against Orders. When an Order matches the market created by the latest available Tradeable Quote in the Crypto-RFQ system, a trade is executed. Trades are reported simultaneously to both parties with an Execution Report.
 
+<u>Note:</u> Quotes are not required to be two sided, but must comply with the minimum quantity requirements set in the Quote Request.
+
+The quote message format is as follows:
 
 {| class="wikitable"
 !colspan="5"|Quote
