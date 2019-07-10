@@ -35,7 +35,7 @@ The format of the quote status request message is:
 - QuoteID(117) of a single Quote <br />
 - QuoteEntryID(299) of a Mass Quote.
 |-
-|colspan="3"|Component block <nowiki><Instrument></nowiki>
+|colspan="3"|Component block <br><nowiki><Instrument></nowiki>
 |
 |
 |-
