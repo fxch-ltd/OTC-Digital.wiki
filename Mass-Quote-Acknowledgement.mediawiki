@@ -148,7 +148,7 @@ Required if NoQuoteEntries > 0
 |Uniquely identifies the quote across the complete set of all quotes for a given quote provider.
 First field in repeating group. Required if NoQuoteEntries > 0.
 |-
-|colspan="3"|Component block <br>< Instrument >
+|colspan="3"|Component block <br><nowiki><Instrument></nowiki>
 |
 |
 |-
