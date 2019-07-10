@@ -50,7 +50,7 @@ NONE = No Security Type
 -----------------
 
 {| class="wikitable"
-!colspan="5"|DontKnowTrade
+!colspan="5"|QuoteRequest
 |-
 ! scope="col"; colspan="2"|Tag
 ! scope="col"|Name
@@ -59,7 +59,7 @@ NONE = No Security Type
 |-
 |colspan="3"|StandardHeader
 |Y
-|MsgType = Q
+|MsgType = R
 |-
 |colspan="2"|131
 |Quote​Req​ID
@@ -88,11 +88,13 @@ Y = Private Quote (1 Specific User)
 |No​Root​Party​IDs
 |
 |Repeating group below should contain unique combinations of RootPartyID, RootPartyIDSource, and RootPartyRole
+|-
 |>>
 |1117
 |Root​Party​ID
 |
 |Used to identify source of RootPartyID. Required if RootPartyIDSource is specified. Required if NoRootPartyIDs > 0.
+|-
 |>>
 |1119
 |Root​Party​Role
