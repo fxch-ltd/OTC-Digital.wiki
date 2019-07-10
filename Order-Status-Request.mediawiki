@@ -52,7 +52,7 @@ The format of the order status request message is:
 |
 |Account mnemonic as agreed between Clearing and institution.
 |-
-|colspan="3"|Component block <Instrument>
+|colspan="3"|Component block <br><nowiki><Instrument></nowiki>
 |Y
 |
 |-
