@@ -85,7 +85,7 @@ Default is Indicative if not specified <br />
 |
 |Account mnemonic as agreed between Clearing and institution.
 |-
-|colspan="3"|Component block <nowiki><Quot​Set​Grp></nowiki>
+|colspan="3"|Component block <br><nowiki><Quot​Set​Grp></nowiki>
 |Y
 |
 |-
@@ -101,7 +101,7 @@ Default is Indicative if not specified <br />
 |Sequential number for the Quote Set. For a given QuoteID - assumed to start at 1.
 Must be the first field in the repeating group.
 |-
-|colspan="3"|Component block <nowiki><Underlying​Instrument></nowiki>
+|colspan="3"|Component block <br><nowiki><Underlying​Instrument></nowiki>
 |
 |
 |-
@@ -112,7 +112,7 @@ Must be the first field in the repeating group.
 |Underlying security's Symbol.
 See Symbol (55) field for description
 |-
-|colspan="3"|Component block <nowiki><Und​Sec​Alt​IDGrp></nowiki>
+|colspan="3"|Component block <br><nowiki><Und​Sec​Alt​IDGrp></nowiki>
 |
 |
 |-
@@ -140,7 +140,7 @@ See Symbol (55) field for description
 |Y
 |Total number of quotes for the quote set across all messages. Should be the sum of all NoQuoteEntries in each message that has repeating quotes that are part of the same quote set.
 |-
-|colspan="3"|Component block <nowiki><Quot​Entry​Grp></nowiki>
+|colspan="3"|Component block <br><nowiki><Quot​Entry​Grp></nowiki>
 |Y
 |
 |-
