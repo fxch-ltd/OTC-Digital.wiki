@@ -53,7 +53,7 @@ C = Quantity Exceeds Order <br />
 D = No Matching Order <br />
 Z = Other
 |-
-|colspan="3"|Component block <Instrument>
+|colspan="3"|Component block <br><nowiki><Instrument></nowiki>
 |Y
 |
 |-
@@ -87,7 +87,7 @@ NONE = No Security Type
 1 = Buy <br />
 2 = Sell
 |-
-|colspan="2"|Component block <OrderQtyData>
+|colspan="2"|Component block <br><nowiki><OrderQtyData></nowiki>
 |Y
 |
 |-
