@@ -91,7 +91,7 @@ The Mass Quote Acknowledgement message format is as follows:
 |Free format text string
 Can be used to elaborate on the reject reason
 |-
-|colspan="3"|Component block <nowiki><Quot​Set​Ack​Grp></nowiki>
+|colspan="3"|Component block <br><nowiki><Quot​Set​Ack​Grp></nowiki>
 |
 |
 |-
@@ -131,7 +131,7 @@ Required if NoQuoteEntries > 0
 |
 |Total number of quotes rejected for the quote set across all messages.
 |-
-|colspan="3"|Component block <<nowiki><Quot​Entry​Ack​Grp></nowiki>
+|colspan="3"|Component block <br><nowiki><Quot​Entry​Ack​Grp></nowiki>
 |
 |
 |-
@@ -148,7 +148,7 @@ Required if NoQuoteEntries > 0
 |Uniquely identifies the quote across the complete set of all quotes for a given quote provider.
 First field in repeating group. Required if NoQuoteEntries > 0.
 |-
-|colspan="3"|Component block <Instrument>
+|colspan="3"|Component block <br><Instrument>
 |
 |
 |-
