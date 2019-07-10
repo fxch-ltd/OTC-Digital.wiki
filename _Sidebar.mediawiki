@@ -32,5 +32,5 @@
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Don't-Know-Trade Don't Know Trade]
 
 # [https://github.com/fxch-ltd/OTC-Digital/wiki/New-Order-Single Orders - Last-look model only]
-#* [https://github.com/fxch-ltd/OTC-Digital/wiki/New-Order-Single New Order Single]
+#* [https://github.com/fxch-ltd/OTC-Digital/wiki/New-Order-Single#new-order--single New Order Single]
 #* [https://github.com/fxch-ltd/OTC-Digital/wiki/Order-Status-Request Order Status Request]
