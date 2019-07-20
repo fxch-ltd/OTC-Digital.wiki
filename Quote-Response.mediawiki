@@ -1,0 +1,3 @@
+======The Quote Response message is used to respond to a IOI message or Quote message. It is also used to counter a Quote or end a negotiation dialog.======
+
+
