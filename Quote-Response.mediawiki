@@ -57,25 +57,16 @@ By courtesy to every provider of Quotes, Crypto-RFQ will inform participating LP
 |colspan="2"|55
 |Symbol
 |
-|Common, "human understood" representation of the security. SecurityID value can be specified if no symbol exists (e.g. non-exchange traded Collective Investment Vehicles)
-Use "[N/A]" for products which do not have a symbol.
+|Common, "human understood" representation of the security.
 |-
 |colspan="2"|167
 |SecurityType
 |
-|It is recommended that CFICode be used instead of SecurityType for non-Fixed Income instruments.
-Required for Fixed Income. Refer to Volume 7 - Fixed Income
-Futures and Options should be specified using the CFICode[461] field instead of SecurityType[167] (Refer to Volume 7 - Recommendations and Guidelines for Futures and Options Markets.) <br />
-CASH = Cash <br />
+|Supported values <br />
+CASH = Cash or Crypto <br />
 FXFWD = FX Forward <br />
 FXSPOT = FX Spot <br />
 FXSWAP = FX Swap <br />
-NONE = No Security Type
-|-
-|colspan="2"|969
-|MinPriceIncrement
-|
-|Minimum price increment for the instrument. Could also be used to represent tick value.
 |-
 |colspan="3"|Component block <nowiki><OrderQtyData></nowiki>
 |
@@ -84,7 +75,7 @@ NONE = No Security Type
 |colspan="2"|38
 |OrderQty
 |Y
-|One of CashOrderQty, OrderQty, or (for CIV only) OrderPercent is required. Note that unless otherwise specified, only one of CashOrderQty, OrderQty, or OrderPercent should be specified.
+|One of CashOrderQty, OrderQty<s>, or (for CIV only) OrderPercent</s> is required. Note that unless otherwise specified, only one of CashOrderQty, OrderQty<s>, or OrderPercent</s> should be specified.
 |-
 |colspan="2"|63
 |SettlType
@@ -110,35 +101,6 @@ B = Broken date - for FX expressing non-standard tenor, SettlDate (64) must be s
 |
 |Can be used to specify the currency of the quoted prices. May differ from the 'normal' trading currency of the instrument being quoted
 |-
-|colspan="2"|132
-|BidPx
-|
-|If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
-|-
-|colspan="2"|133
-|OfferPx
-|
-|If F/X quote, should be the "all-in" rate (spot rate adjusted for forward points). Note that either BidPx, OfferPx or both must be specified.
-|-
-|colspan="2"|134
-|BidSize
-|
-|Specifies the bid size. If MinBidSize is specified, BidSize is interpreted to contain the maximum bid size.
-|-
-|colspan="2"|135
-|OfferSize
-|
-|Specified the offer size. If MinOfferSize is specified, OfferSize is interpreted to contain the maximum offer size.
-|-
-|colspan="2"|189
-|BidForwardPoints
-|
-|May be applicable for F/X quotes
-|-
-|colspan="2"|191
-|OfferForwardPoints
-|
-|May be applicable for F/X quotes
 |-
 |colspan="2"|60
 |TransactTime
