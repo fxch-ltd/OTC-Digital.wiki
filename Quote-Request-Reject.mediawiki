@@ -33,7 +33,7 @@ The quote request reject message format is as follows:
 11 = Insufficient credit <br />
 99 = Other <br />
 |-
-|colspan="3"|Component block <nowiki><Quot​Req​Rjct​Grp></nowiki>
+|colspan="3"|Component block <nowiki><QuotReqRjctGrp></nowiki>
 |Y
 |
 |-
@@ -50,21 +50,17 @@ The quote request reject message format is as follows:
 |55
 |Symbol
 |
-|Common, "human understood" representation of the security. SecurityID value can be specified if no symbol exists (e.g. non-exchange traded Collective Investment Vehicles)
-Use "[N/A]" for products which do not have a symbol.
+|Common, "human understood" representation of the security.
 |-
 |>>
 |167
 |Security​Type
 |
-|It is recommended that CFICode be used instead of SecurityType for non-Fixed Income instruments.
-Required for Fixed Income. Refer to Volume 7 - Fixed Income <br />
-Futures and Options should be specified using the CFICode[461] field instead of SecurityType[167] (Refer to Volume 7 - Recommendations and Guidelines for Futures and Options Markets.) <br />
-CASH = Cash <br />
+|Supported values: <br />
+CASH = Cash or Crypto <br />
 FXFWD = FX Forward <br />
 FXSPOT = FX Spot <br />
 FXSWAP = FX Swap <br />
-NONE = No Security Type
 |-
 |>>
 |969
