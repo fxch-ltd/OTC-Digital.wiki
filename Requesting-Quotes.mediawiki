@@ -57,19 +57,19 @@ Y = Private Quote (1 Specific User)
 |colspan="2"|1116
 |No​Root​Party​IDs
 |
-|Repeating group below should contain unique combinations of RootPartyID, RootPartyIDSource, and RootPartyRole
+|Repeating group below should contain unique combinations of RootPartyID, <s>RootPartyIDSource, and</s> RootPartyRole
 |-
 |>>
 |1117
 |Root​Party​ID
 |
-|Used to identify source of RootPartyID. Required if RootPartyIDSource is specified. Required if NoRootPartyIDs > 0.
+|Used to identify RootParty. Required if NoRootPartyIDs > 0.
 |-
 |>>
 |1119
 |Root​Party​Role
 |
-|Identifies the type of RootPartyID (e.g. Executing Broker). Required if NoRootPartyIDs > 0. <br />
+|Identifies the type of RootPartyID (e.g. Executing Broker). Required if NoRootPartyIDs > 0. Used to cover many use case combinations <br />
 1 = Executing Firm (formerly FIX 4.2 ExecBroker) <br />
 3 = Client ID (formerly FIX 4.2 ClientID) <br />
 4 = Clearing Firm (formerly FIX 4.2 ClearingFirm) <br />
@@ -106,16 +106,13 @@ Y = Private Quote (1 Specific User)
 |55
 |Symbol
 |
-|Common, "human understood" representation of the security. SecurityID value can be specified if no symbol exists (e.g. non-exchange traded Collective Investment Vehicles)
-Use "[N/A]" for products which do not have a symbol.
+|Common, "human understood" representation of the security.
 |-
 |>>
 |167
 |Security​Type
 |
-|It is recommended that CFICode be used instead of SecurityType for non-Fixed Income instruments.
-Required for Fixed Income. Refer to Volume 7 - Fixed Income
-Futures and Options should be specified using the CFICode[461] field instead of SecurityType[167] (Refer to Volume 7 - Recommendations and Guidelines for Futures and Options Markets.) <br />
+|Supported values: <br />
 CASH = Cash <br />
 FXFWD = FX Forward <br />
 FXSPOT = FX Spot <br />
@@ -132,7 +129,7 @@ NONE = No Security Type
 |537
 |Quote​Type
 |
-|Type of quote being requested from counterparty or market (e.g. Indicative, Firm, or Restricted Tradeable) <br />
+|Type of quote being requested from counterparty or market (e.g. Indicative, Firm<s>, or Restricted Tradeable</s>) <br />
 0 = Indicative <br />
 1 = Tradeable
 |-
@@ -176,13 +173,13 @@ For NDFs either SettlType (specifying the tenor) or SettlDate must be specified.
 |193
 |Settl​Date2
 |
-|Can be used with OrdType = "Forex - Swap" to specify the "value date" for the future portion of a F/X swap.
+|Can be used with OrdType = "Forex - Swap" to specify the "value date" for the far leg of an F/X swap.
 |-
 |>>
 |192
 |Order​Qty2
 |
-|Can be used with OrdType = "Forex - Swap" to specify the order quantity for the future portion of a F/X swap.
+|Can be used with OrdType = "Forex - Swap" to specify the order quantity for the far leg of an F/X swap.
 |-
 |>>
 |15
@@ -211,13 +208,14 @@ For NDFs either SettlType (specifying the tenor) or SettlDate must be specified.
 |Quote​Qualifier
 |
 |Required if NoQuoteQualifiers > 1 <br />
+Only supported value: <br />
 A = All or None (AON)
 |-
 |>>
 |126
 |Expire​Time
 |
-|The time when Quote Request will expire.
+|The time when this Quote Request will expire. Maximum 3 minutes for Indicative Quotes, unlimited is missing.
 |-
 |>>
 |60
@@ -233,13 +231,13 @@ A = All or None (AON)
 |453
 |No​Party​IDs
 |
-|Repeating group below should contain unique combinations of PartyID, PartyIDSource, and PartyRole
+|Repeating group below should contain unique combinations of PartyID, <s>PartyIDSource, and</s> PartyRole
 |-
 |>>
 |448
 |Party​ID
 |
-|Used to identify source of PartyID. Required if PartyIDSource is specified. Required if NoPartyIDs > 0.
+|Used to identify Party. Required if NoPartyIDs > 0.
 |-
 |>>
 |452
@@ -279,7 +277,7 @@ A = All or None (AON)
 |523
 |Party​Sub​ID
 |
-|Sub-identifier (e.g. Clearing Account for PartyRole (452)=Clearing Firm, Locate ID # for PartyRole=Locate/Lending Firm, etc). Not required when using PartyID (448), PartyIDSource (447), and PartyRole.
+|Sub-identifier (e.g. Clearing Account for PartyRole (452)=Clearing Firm).
 |-
 |>>
 |803
