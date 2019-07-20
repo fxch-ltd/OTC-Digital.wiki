@@ -2,9 +2,9 @@
 
 ===Quote Response===
 
-When a Quote request is sent as a result of a User looking for a quantity not readily available in the public stream, it may result in a Trade.
+When a Quote request is sent as a result of a User looking for a quantity not readily available in the public stream, it may not always result in a Trade.
 
-By courtesy to every providers of Quotes, Crypto-RFQ will inform participants if a trade has happened with another LP or if the User passed or let the Quote expire without trading.
+By courtesy to every provider of Quotes, Crypto-RFQ will inform participating LPs if a trade happened with another LP or if the User "passed" or let the Quote expire without trading.
 
 
 
