@@ -69,8 +69,7 @@ The Mass Quote message format is as follows:
 |Quote​Type
 |
 |Type of Quote
-Default is Indicative if not specified <br />
-0 = Indicative <br />
+Since MassQuote is only for no-last-look model, supported value: <br />
 1 = Tradeable
 |-
 |colspan="2"|301
