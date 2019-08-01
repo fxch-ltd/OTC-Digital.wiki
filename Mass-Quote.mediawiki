@@ -67,7 +67,7 @@ The Mass Quote message format is as follows:
 |-
 |colspan="2"|537
 |Quote​Type
-|Y
+|
 |Type of Quote
 Default is Indicative if not specified <br />
 0 = Indicative <br />
