@@ -5,6 +5,23 @@ Two business models are available:
 * Indicative quoting – Used to show a market as an intention to trade, but requiring the confirmation of the LP to complete a fill (in effect providing a “last look” opportunity). Used to stream quotes temporarily (1-3mn) and privately in larger sizes.
 The quotation messages fall into two sub-categories – those used for quoting single or two-sided Quotes, and those used to quote multi laddered quotes (1 message carries multiple Bid/Ask prices and sizes) - ‘Mass quoting’.
 
+Message flow
+
+{|
+! System
+! ↔
+! LP
+|-
+|QuoteRequest
+|⇢
+|
+|-
+|
+|⇠
+|QuoteRequestReject
+|-
+|}
+
 ======FIX: In some markets it is the practice to request quotes from brokers prior to placement of an order. The quote request message is used for this purpose. This message is commonly referred to as an Request For Quote (RFQ)======
 
 ===Quote Request===
