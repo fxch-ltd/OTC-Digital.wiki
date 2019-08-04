@@ -24,7 +24,7 @@ Message flow
 |NewOrderSingle
 |⇢
 |
-|(for Tradeable Quotes)
+|(for Indicative Quotes)
 |-
 |
 |⇠
