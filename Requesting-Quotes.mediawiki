@@ -20,6 +20,18 @@ Message flow
 |⇠
 |QuoteRequestReject
 |-
+|
+|⇠
+|MassQuote
+|-
+|
+|⇠
+|Quote
+|-
+|QuoteResponse
+|⇢
+|
+|-
 |}
 
 ======FIX: In some markets it is the practice to request quotes from brokers prior to placement of an order. The quote request message is used for this purpose. This message is commonly referred to as an Request For Quote (RFQ)======
