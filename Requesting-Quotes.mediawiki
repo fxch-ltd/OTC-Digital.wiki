@@ -142,11 +142,10 @@ Y = Private Quote (1 Specific User)
 |Security​Type
 |
 |Supported values: <br />
-CASH = Cash <br />
+CASH = Cash (for Crypto) <br />
 FXFWD = FX Forward <br />
 FXSPOT = FX Spot <br />
-FXSWAP = FX Swap <br />
-NONE = No Security Type
+FXSWAP = FX Swap
 |-
 |>>
 |969
@@ -179,7 +178,7 @@ For single instrument use. FX values, 1 = Buy, 2 = Sell; This is from the perspe
 |38
 |Order​Qty
 |Y
-|One of CashOrderQty, OrderQty, or (for CIV only) OrderPercent is required. Note that unless otherwise specified, only one of CashOrderQty, OrderQty, or OrderPercent should be specified.
+|Quantity requested expressed in units of Currency(15).
 |-
 |>>
 |63
@@ -214,7 +213,7 @@ For NDFs either SettlType (specifying the tenor) or SettlDate must be specified.
 |15
 |Currency
 |
-|Can be used to specify the desired currency of the quoted price. May differ from the 'normal' trading currency of the instrument being quote requested.
+|Can be used to specify the desired currency of the quoted price. May differ from the 'normal' trading currency of the instrument being requested.
 |-
 |>>
 |1
@@ -244,7 +243,7 @@ A = All or None (AON)
 |126
 |Expire​Time
 |
-|The time when this Quote Request will expire. Maximum 3 minutes for Indicative Quotes, unlimited is missing.
+|The time when this Quote Request will expire. Maximum 3 minutes for Indicative Quotes, unlimited if missing.
 |-
 |>>
 |60
