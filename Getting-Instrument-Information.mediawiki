@@ -48,7 +48,7 @@ The security list request message format is as follows:
 |colspan="2"|320
 |Security​Req​ID
 |Y
-|Unique ID of a Security Definition Request.
+|Unique ID of a Security List Request.
 |-
 |colspan="2"|559
 |Security​List​Request​Type
@@ -174,11 +174,10 @@ In case LP runs a marketplace
 |Security​Type
 |
 |Valid values: <br />
-CASH = Cash <br />
+CASH = Cash (for Crypto) <br />
 FXFWD = FX Forward <br />
 FXSPOT = FX Spot <br />
-FXSWAP = FX Swap <br />
-NONE = No Security Type
+FXSWAP = FX Swap
 |-
 | >>
 |969
