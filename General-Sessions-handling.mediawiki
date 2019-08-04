@@ -1,3 +1,4 @@
+__NOTOC__
 === Sessions handling ===
 Connection to the system should be established over TCP/IP using SSL security.
 Crypto-RFQ must be configured for individual Institutions and bespoke certificates must be exchanged to enable the use of SSL secured connections.
@@ -14,14 +15,25 @@ One can use an XML Data Dictionary as a validator file with a QuickFIX implement
 
 
 ==== Business Message Reject====
+
+====== FIX: The Business Message Reject message can reject an application-level message which fulfills session-level rules and cannot be rejected via any other means. Note if the message fails a session-level rule (e.g. body length is incorrect), a session-level Reject message should be issued.======
+
+
+Message flow
+
 {|
-|System
-|=>
-|LP
+! System
+! ↔
+! LP
 |-
-|LP
-|=>
-|System
+|BusinessMessageReject
+|⇢
+|
+|-
+|
+|⇠
+|BusinessMessageReject
+|-
 |}
 
 
