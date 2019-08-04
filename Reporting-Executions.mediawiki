@@ -2,17 +2,36 @@
 
 
 ====Execution Report====
+
+Message flow
+
 {|
-|System
-|=>
-|LP
+! System
+! ↔
+! LP
+! Use Case
+|-
+|ExecutionReport
+|⇢
+|
+| (for Tradeable Quotes)
+|-
+|
+|⇠
+|ExecutionAcknowledgement
+|
+|-
+|NewOrderSingle
+|⇢
+|
 |(for Tradeable Quotes)
 |-
-|LP
-|=>
-|System
-|(for Indicative Quotes)
+|
+|⇠
+|ExecutionReport
+|
 |}
+
 
 In Crypto-RFQ the execution report message is used for:
 * System to notify LP of an execution on a tradeable quote
