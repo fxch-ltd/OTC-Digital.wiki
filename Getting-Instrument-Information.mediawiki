@@ -129,7 +129,7 @@ Only supported value: <br />
 |colspan="2"|320
 |SecurityReqID
 |
-|Unique ID of a Security List Request message.
+|Unique ID of the Security List Request message responded to.
 |-
 |colspan="2"|560
 |Security​Request​Result
