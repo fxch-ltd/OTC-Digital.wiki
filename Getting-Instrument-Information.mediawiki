@@ -126,6 +126,11 @@ The Security List message is used by the LP to inform the System and return a li
 Only supported value: <br />
 2 = Trading List
 |-
+|colspan="2"|320
+|SecurityReqID
+|
+|Unique ID of a Security List Request message.
+|-
 |colspan="2"|560
 |Security​Request​Result
 |
