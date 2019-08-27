@@ -183,8 +183,8 @@ For single instrument use. FX values, 1 = Buy, 2 = Sell; This is from the perspe
 |>>
 |63
 |Settl​Type
-|
-|For NDFs either SettlType (specifying the tenor) or SettlDate must be specified. <br />
+|!Y!
+|For NDFs either SettlType (specifying the tenor) or SettlDate must be specified. To avoid confusion, we will always populate.<br />
 0 = Regular / FX Spot settlement (T+1 or T+2 depending on currency) <br />
 1 = Cash (TOD / T+0) <br />
 2 = Next Day (TOM / T+1) <br />
@@ -193,9 +193,9 @@ B = Broken date - for FX expressing non-standard tenor, SettlDate (64) must be s
 |>>
 |64
 |Settl​Date
-|
+|!Y!
 |Can be used (e.g. with forex quotes) to specify the desired "value date".
-For NDFs either SettlType (specifying the tenor) or SettlDate must be specified.
+For NDFs either SettlType (specifying the tenor) or SettlDate must be specified. To avoid confusion, we will always populate.
 |-
 |>>
 |193
