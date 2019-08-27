@@ -191,7 +191,7 @@ See Symbol (55) field for description
 |64
 |Settl​Date
 |! Y !
-|Can be used with forex quotes to specify a specific "value date".  To avoid confusion, please always populate.
+|Can be used to specify a specific "value date".  To avoid confusion, please always populate.
 |-
 |>>
 |15
