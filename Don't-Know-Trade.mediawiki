@@ -50,7 +50,8 @@ The Don’t Know Trade (DK) format is as follows:
 |Y
 |MsgType = Q
 |-
-|colspan="2"|37	OrderID
+|colspan="2"|37
+|OrderID
 |Y
 |
 |Broker Order ID as identified on problem execution
